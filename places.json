@@ -268,6 +268,140 @@
         "indoor",
         "steps"
       ]
+    },
+    {
+      "id": "sun-bear-malaysia-2026",
+      "name": "Sun Bear Malaysia 2026/2027",
+      "kind": "walk",
+      "area": "City Centre, Kuala Lumpur",
+      "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
+      "free": true,
+      "free_detail": "Free, no ticket and no booking. The organiser describes a public art trail: find a bear, scan its QR code, listen. Nothing is gated.",
+      "dates": {
+        "start": "2026-11-25",
+        "end": "2027-01-10"
+      },
+      "hours": "Outdoor trail around the building during the day; no closing time published by the organiser.",
+      "transit": {
+        "station": "Masjid Jamek",
+        "lines": [
+          "LRT Ampang Line",
+          "LRT Sri Petaling Line",
+          "LRT Kelana Jaya Line"
+        ],
+        "walk_minutes": 5,
+        "note": "A few minutes on foot along Jalan Raja. Sits inside the KL Car-Free Morning route on Sundays."
+      },
+      "source_url": "https://sunbearmalaysia.lailaiart.com/",
+      "discovered_via": "google",
+      "last_verified": "2026-12-15",
+      "first_sent": "2026-12-15",
+      "tags": [
+        "public-art",
+        "walk",
+        "free",
+        "city-centre",
+        "sunday"
+      ]
+    },
+    {
+      "id": "galeri-petronas-first-glimpse-2026",
+      "name": "Galeri PETRONAS: First Glimpse",
+      "kind": "exhibition",
+      "area": "KLCC, Kuala Lumpur",
+      "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
+      "free": true,
+      "free_detail": "Free admission, walk-in, no booking and no slot reservation (the gallery's own FAQ).",
+      "dates": {
+        "start": "2026-08-28",
+        "end": "2027-03-31"
+      },
+      "hours": "Tue-Fri 10:00-18:00, Sat-Sun 10:00-18:30, closed Mondays (gallery site). The mall's own listing says daily 10:00-22:00; the gallery's hours are the ones to trust.",
+      "transit": {
+        "station": "Persiaran KLCC",
+        "lines": [
+          "MRT Putrajaya Line"
+        ],
+        "walk_minutes": 2,
+        "note": "About 70m from the station, with a direct connection; KLCC park loop is next door for steps."
+      },
+      "source_url": "https://www.galeripetronas.com/first-glimpse",
+      "discovered_via": "google",
+      "last_verified": "2026-12-15",
+      "first_sent": "2026-12-15",
+      "tags": [
+        "art",
+        "indoor",
+        "free",
+        "closed-mondays"
+      ]
+    },
+    {
+      "id": "readiculous-book-club-2026-12-17",
+      "name": "Readiculous Book Club",
+      "kind": "event",
+      "area": "SS25 Taman Bukit Emas, Petaling Jaya, Selangor",
+      "venue": "Lot L3, 99C Jalan SS 25/2",
+      "free": true,
+      "free_detail": "RM0.00 ticket; a seat still has to be booked on CloudJoi.",
+      "dates": {
+        "start": "2026-12-17",
+        "end": "2026-12-17",
+        "recurrence": "monthly"
+      },
+      "hours": "20:00-22:00, 120 minutes, doors 15 minutes before. 18 and over.",
+      "transit": {
+        "station": "Taman Bahagia",
+        "lines": [
+          "LRT Kelana Jaya Line"
+        ],
+        "walk_minutes": null,
+        "note": "Taman Bahagia serves SS25; the venue is a shoplot on Jalan SS 25/2. Walking minutes not published, so check before you set off."
+      },
+      "source_url": "https://www.cloudjoi.com/shows/8002-readiculous-book-club",
+      "discovered_via": "google",
+      "last_verified": "2026-12-15",
+      "first_sent": "2026-12-15",
+      "tags": [
+        "books",
+        "social",
+        "free",
+        "evening",
+        "selangor"
+      ]
+    },
+    {
+      "id": "christmas-wonderland-central-market-2026",
+      "name": "Christmas Wonderland at Central Market",
+      "kind": "market",
+      "area": "Chinatown, Kuala Lumpur",
+      "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
+      "free": true,
+      "free_detail": "No admission is listed by the organiser and it runs inside Central Market, which has no entry charge. Stalls are the spend.",
+      "dates": {
+        "start": "2026-12-18",
+        "end": "2026-12-21"
+      },
+      "hours": "10:00-22:00 daily. Organised by Dream Douche.",
+      "transit": {
+        "station": "Pasar Seni",
+        "lines": [
+          "MRT Kajang Line",
+          "LRT Kelana Jaya Line"
+        ],
+        "walk_minutes": 5,
+        "note": "A few minutes into Jalan Hang Kasturi; pairs with the People Textile show on Petaling Street on a weekday."
+      },
+      "source_url": "https://centralmarket.com.my/christmas-wonderland/",
+      "discovered_via": "google",
+      "last_verified": "2026-12-15",
+      "first_sent": "2026-12-15",
+      "tags": [
+        "christmas",
+        "market",
+        "chinatown",
+        "food-nearby"
+      ]
     }
   ]
 }
