@@ -7,7 +7,7 @@ Cadence: weekly, Tuesdays 09:00 Asia/Kuala_Lumpur, 60-minute window.
 
 Somewhere to be that costs little: malls worth wandering, free museums and galleries, cultural buildings, markets, parks with something happening, cheap places to sit and eat. In KL or nearby Selangor.
 
-Standing category: **food plus an activity, value for money**, leaning non-console: board game cafes, tabletop and card games, karaoke with food, bowling, darts, arcades with a kitchen, the kind of place where one spend covers eating and doing. Consoles are one variant, not the default. Seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI (RM20 minimum spend per person buys an hour of console gaming alongside the food). The bar here is value rather than raw cheapness: what you get for the price, food plus activity, and how long it fills.
+Standing category: **food plus an activity, value for money**, in two labelled kinds. **Food first** is the model and ranks first: you spend on food and the entertainment comes with that spend (ATO Gaming Cafe in TTDI, RM20 minimum spend per head buys an hour of console; Boards & Brews, one drink minimum and the games are free; a yakiniku buffet with live music and magic around the tables). **Activity first** ranks lower: you pay an hourly or per-head activity rate and food is on sale or discounted (a carnival games bar with a ticketed session and 10% off the food, a board game cafe with a table fee and a kitchen). His words, 15 Dec 2026: "where you pay for food and then get other types of entertainment for free or something". Not a gaming category: karaoke rooms that serve food, pool halls with a kitchen, bowling, arcades, sim racing, mini golf, laser tag, escape rooms, board game libraries with real food. Consoles are one variant, not the default, and every digest carries at least one entry that is not gaming at all. The bar here is value rather than raw cheapness: what you get for the price, and how long it fills. The price end is set by Double Crit Cyber Cafe, which he picked out himself on 15 Dec 2026 ("the double crit one is very good"): PC from RM6 an hour, PS5 RM15, Switch 2 RM10, 4.9 from 82 reviews. An entry asking RM20 or more per head per hour has to justify itself against that rate in the entry itself, naming what the extra money buys, and it never leads on price.
 
 The bar:
 - **Cheap to be there.** Free entry, or the cheapest thing that gets you in the door named explicitly.
@@ -29,23 +29,43 @@ Closure status comes from **Google Maps or the venue's own page, never from a bl
 
 Two sources per place where possible: the place's own page or its Google Maps listing for existence, hours, closure status and rating, and a price source for the cost (the venue's own menu, or its delivery listing on foodpanda or Grab). Record the date checked.
 
-## 4. Dedupe and the record of what was sent
+## 4. The self-evaluation gate
+
+His design, 15 Dec 2026: "after you get all the places then you self evaluate it based on what you know about me then if okay then only add to the Google Maps list, and also tell me".
+
+The order is fixed and never reordered: gather, verify, **evaluate here**, then pin. Nothing reaches a Maps list, and nothing goes into the digest, before it passes this step.
+
+Judge every candidate against `taste-profile.json`, in his terms rather than the venue's:
+
+1. **In the mould, or the deliberate 30%?** Say which, and why. About 70% in his mould, about 30% deliberately off it.
+2. **Cheap for its kind?** The comparator, named, with both numbers and the date they were read.
+3. **Reachable from where he actually is?** Transit station, walking minutes, and whether it sits in a cluster he can do on one trip.
+4. **Would he be glad he went?** One line, in his terms. If it cannot be said in one line, the candidate is not ready.
+5. **Is there a reason he would not?** Crowds, a queue that makes it not worth the trip, a part of town he does not go to, a place that only works with a group, food he does not eat. A real reason either fails the candidate or travels with it as a caveat in the entry's own line.
+
+The verdict is `pass` or `fail`, with the reason, recorded on the record itself: `self_eval.verdict`, `self_eval.reason`, `self_eval.mould` (`in_mould` or `off_pattern`), `self_eval.checked_on`. A failed candidate goes to `considered_and_dropped` with the same fields, so a later run does not propose it again and he can see what was turned down if he disagrees.
+
+A candidate is not rescued by being interesting. A fail means no pin and no entry.
+
+The report is part of the run, not optional: what passed and went into which list, and briefly what failed and why.
+
+## 5. Dedupe and the record of what was sent
 
 Read `cheap-places.json` from the repo before searching. Skip anything in `sent`. Seeds are never re-suggested. Rejected candidates go into `considered_and_dropped` with the reason.
 
-## 5. Format
+## 6. Format
 
 Cluster first, dates second, same as the events digest: name the cluster by area or station, say what the walk between stops is, then the entries. Each entry: name, what it is, what it costs, transit and walking minutes, and the source link. Mark the off-pattern ones.
 
-## 6. What it writes back
+## 7. What it writes back
 
-- `cheap-places.json`: upsert by `id`, with `cluster`, price, transit and `last_verified`; append to `sent` and `considered_and_dropped`.
+- `cheap-places.json`: upsert by `id`, with `cluster`, price, transit, `self_eval` and `last_verified`; append to `sent` and `considered_and_dropped`, carrying `self_eval` on the rejected ones too.
 - `digests/places-YYYY-MM-DD.md`: the digest as sent.
-- The shared Google Maps list "🚶 Walk for Happiness" (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8): every place the digest sends, added as a pin, plus any older record still marked `maps.in_list` false. Never create a second list.
-- The report says how many pins the run added, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
+- The Maps pins, across exactly three lists: **"🚶 Walk for Happiness"** (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8) for free events and places; **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9) for plain food; and the **games-and-food list** for every value-category entry, which he asked for himself on 15 Dec 2026 ("save these as games + food list please") and which the other task is creating. Its exact name and link get written in here as soon as that task reports them; until then a value-category pin waits rather than landing on the wrong list. Every place the digest sends becomes a pin, plus any older record still marked `maps.in_list` false. Never create a second list of any kind.
+- Only places that passed the gate in section 4 are pinned. The report says how many pins the run added, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor.
 
-## 7. When nothing clears the bar
+## 8. When nothing clears the bar
 
 One line saying so, and what was rejected. No filler.
