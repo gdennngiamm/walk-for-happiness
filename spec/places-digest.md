@@ -7,6 +7,8 @@ Cadence: weekly, Tuesdays 09:00 Asia/Kuala_Lumpur, 60-minute window.
 
 Somewhere to be that costs little: malls worth wandering, free museums and galleries, cultural buildings, markets, parks with something happening, cheap places to sit and eat. In KL or nearby Selangor.
 
+Standing category: **food plus an activity, value for money**. Board game cafes, gaming lounges, karaoke with food, bowling, arcades with a kitchen, the kind of place where one spend covers eating and doing. Seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI (RM20 minimum spend per person buys an hour of console gaming alongside the food). The bar here is value rather than raw cheapness: what you get for the price, food plus activity, and how long it fills.
+
 The bar:
 - **Cheap to be there.** Free entry, or the cheapest thing that gets you in the door named explicitly.
 - **Reachable.** Transit station and walking minutes in every entry, as in the events digest.
@@ -20,6 +22,8 @@ The mix rule, in his words: "don't be afraid to mix it up like 30%". About 70% i
 Google search and Google Maps, TikTok as public post pages, Instagram as a manual check, plus the organisers' and venues' own pages.
 
 ## 3. How it verifies
+
+Closure status first: open the Google Maps listing and read `business_status` before anything else. A place marked permanently or temporarily closed is dropped, whatever else it has going for it.
 
 Two sources per place where possible: the place's own page or its Google Maps listing for existence, hours, closure status and rating, and a price source for the cost (the venue's own menu, or its delivery listing on foodpanda or Grab). Record the date checked.
 
