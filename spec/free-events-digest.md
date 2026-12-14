@@ -1,0 +1,59 @@
+# Free events digest — run spec
+
+What it is: free, dated things to do in Kuala Lumpur and nearby Selangor, grouped so you can do a trip on foot.
+Cadence: every 3 days, 09:00 Asia/Kuala_Lumpur, one-shot wake that schedules the next one three days out.
+Original brief: `spec/walk-for-happiness.md` (his own file, verbatim). This page is the operating spec built on it.
+
+## 1. What it looks for, and the bar
+
+Free to enter, dated inside the next 7 days, in KL or nearby Selangor (Petaling Jaya, Subang Jaya, Shah Alam, Kajang, Seri Kembangan).
+
+Standing categories, swept every run:
+- Free museums and galleries. Always checked, even when nothing new is announced.
+- Markets, bazaars and pop-up stores.
+- Festivals, concerts and screenings.
+- Outdoor walks, trails and public art.
+- One-off weekend things that only get posted socially.
+
+The bar, all three required:
+- **Free to enter.** General admission costs nothing. If part of it is paid, say which part and still call it free only if you can walk in for nothing.
+- **Dated and current.** The date is checked against today. An expired event is never listed.
+- **Verified on the organiser's own page.** Not an aggregator, not a listing badge.
+
+## 2. Where it looks
+
+- Google search, for dated listings and news.
+- TikTok, as public post pages (its in-site search does not render for us).
+- Instagram, as a manual check: hashtag and keyword search does not load even signed in.
+- Organiser pages already in `places.json`, plus the venue and organiser sites they point to.
+
+A social post can show that a thing exists and roughly when. It cannot confirm free entry or the exact date.
+
+## 3. How it verifies
+
+Load the organiser's own page and record: dates, hours, what exactly is free, the venue, the transit station and walking minutes, and `discovered_via`. Set `last_verified` to today. Anything older than about two weeks gets re-checked before it is used again.
+
+## 4. Dedupe and the record of what was sent
+
+Read `places.json` and `sent-events.json` from the repo before searching (use a cache-busting query string on the raw URL). Skip anything in `sent` unless it is a new edition or a new date window. `do_not_repeat` holds the weekly fixtures. Every rejected candidate goes into `considered_and_dropped` with the reason, so a later run does not re-propose it.
+
+## 5. Format
+
+Cluster first, dates second.
+- Lead with the walkable cluster, named by its area or station: "Chinatown / Pasar Seni", "Merdeka / Jalan Raja".
+- Say what the walk between the stops is, in minutes or in streets.
+- Keep the date inside the cluster for anything that only runs certain days.
+- Every entry: name, venue, dates and hours, what is free, transit station plus walking minutes, source link.
+
+## 6. What it writes back
+
+- `places.json`: upsert by `id`, with `cluster`, `maps` and `last_verified`. Add a cluster entry when a place fits no existing one.
+- `sent-events.json`: append what went out, and any rejected candidate.
+- `digests/YYYY-MM-DD.md`: the digest as sent.
+- The shared Google Maps list "🚶 Walk for Happiness": every place whose `maps.in_list` is false, not only the new ones. If the list is unreachable, say so in the report.
+
+Commit straight to `main` through the GitHub file editor. The upload page renames a file that already exists, so do not use it for edits.
+
+## 7. When nothing clears the bar
+
+Say so in one line and send nothing else. No padding with permanent malls, parks or anything already sent. A thin run is a correct run.
