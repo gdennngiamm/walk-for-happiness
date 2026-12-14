@@ -34,6 +34,7 @@ One record per verified place or event. Fields:
 | `id` | Stable slug. Upsert on this; never make a second record for the same thing. |
 | `name` | What it is called. |
 | `kind` | `event`, `market`, `exhibition`, `screening`, `walk`, `festival`. |
+| `cluster` | The walkable area it belongs to, keyed to an entry in `clusters`. |
 | `area` | Neighbourhood and city or state. |
 | `venue` | Building and address line as the organiser gives it. |
 | `free` | `true` only when general admission costs nothing. |
@@ -47,6 +48,10 @@ One record per verified place or event. Fields:
 | `first_sent` | The date it first went into a digest, or `null`. |
 | `tags` | Free-form, for filtering later. |
 
+### `clusters`
+
+`clusters` maps a cluster id to `label`, `station`, `lines` and `walk_note`. Each place names its cluster, so the digest reads the grouping instead of working it out again. Two places belong in the same cluster when you would do them on one trip without moving the car.
+
 ### Rules
 
 - Only record what was checked against the organiser's own page. Google, TikTok, Instagram and other listings are for finding candidates, never for confirming them.
@@ -58,6 +63,16 @@ One record per verified place or event. Fields:
 ## `sent-events.json`
 
 `sent` holds one row per place that has gone out, with the date it went out. `do_not_repeat` holds things that should not come back at all, with the reason: weekly fixtures, and one-off events that have ended. `considered_and_dropped` holds candidates a run rejected and why, so a later run does not propose them again.
+
+## How a digest is grouped
+
+Area first, dates second. This is how he asked for it on 15 Dec 2026: "I like how you clumped events together and like walkable ones in the same area, keep that up."
+
+- Lead with the cluster, named by its area or its station: Chinatown / Pasar Seni, Merdeka / Jalan Raja, Bukit Bintang / LaLaport.
+- Say what the walk between the stops actually is, in minutes or in streets.
+- Inside a cluster, keep the dates. Something that only runs on Saturday is labelled Saturday.
+- A place that stands alone gets its own cluster line with its station rather than being forced into a cluster it does not belong to.
+- Group by cluster in `places.json` too: add the new cluster to `clusters` when a place does not fit an existing one.
 
 ## How a new run adds to this
 
