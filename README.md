@@ -12,6 +12,29 @@ The point is not a long list. It is a short list you can act on, where every ent
 | `places.json` | Every venue and event that has been verified. The digest reads this and appends to it. |
 | `sent-events.json` | What has already been sent, so a run never repeats itself. |
 | `digests/` | Each digest as it went out, one file per date. |
+| `taste-profile.json` | The seed places from his own Google Maps list, the pattern they describe, and the 70/30 mix rule. The reference for judging whether a place is in his mould or deliberately off it. |
+| `cheap-places.json` | The places digest's dataset: cheap places to eat and hang out, verified, with price, transit and cluster. |
+
+## The places digest
+
+A second, separate digest, running weekly on Tuesdays. Where the events digest answers "what is on", this one answers "where can I go and hang out without spending much".
+
+- Cheap places to eat and hang out in KL and nearby Selangor, not only free events.
+- **Price in every entry**: the cheapest thing that gets you in the door, and what a normal visit costs.
+- **Transit in every entry**, same as the events digest, plus the walk.
+- **Grouped by walkable cluster**, same rule as the events digest.
+- **About 70% in his mould, about 30% deliberately off it.** His words: "don't be afraid to mix it up like 30%". The off-pattern third is a different kind of place, a different pocket of the city, or something he has never asked for. It still has to be cheap and reachable, and the digest says which entries are the off-pattern ones and why.
+- Verified against the place's own page or its Google Maps listing, with the date checked. No chain he can find in any mall, presented as a find.
+
+Records live in `cheap-places.json`, which carries `places`, `clusters`, `sent`, `do_not_repeat` and `considered_and_dropped`, mirroring the events dataset.
+
+## The taste profile
+
+`taste-profile.json` holds the five places from his own Google Maps list, read on 15 Dec 2026, plus what they add up to: free to walk into, lots to look at, indoors when it rains, central and on transit. Three malls, a free museum and a free cultural building, all in the Bukit Bintang / Imbi pocket.
+
+Two uses:
+- Judge a candidate: does it share those signals, or is it the deliberate 30%?
+- Never re-suggest a seed. The seeds are the yardstick, not the answer.
 
 ## Where a run looks
 
