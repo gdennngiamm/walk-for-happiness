@@ -154,7 +154,7 @@ New places do not only live in digests. After a place clears the verification ba
 - There are exactly three lists, each with its own job. Never create a second of any of them.
   - **"🚶 Walk for Happiness"** on gdennngiamm@gmail.com: https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8. Free events and places.
   - **"🍜 KL Cheap Eats"**: https://maps.app.goo.gl/px68MoPftirvRc1u9. Plain food finds.
-  - **The games-and-food list**, which he asked for himself on 15 Dec 2026: "save these as games + food list please". Every value-category find goes here, food first and activity first alike, not to Cheap Eats. The exact name and link are filled in here once the task creating it reports them.
+  - **"🎮 Games + Food"**: https://maps.app.goo.gl/mgVeuGrhrQuR9xC38. Every value-category find goes here, food first and activity first alike, not to Cheap Eats. He asked for it himself on 15 Dec 2026: "save these as games + food list please". Verified live on 15 Dec 2026 with 7 places on it, Double Crit among them.
 - Routing is by kind: an event or a place you go to be in goes to the walk list, a place you go to eat goes to Cheap Eats, a place where spending on food buys an activity (or the other way round) goes to the games-and-food list. A find never goes to two lists.
 - Every place a digest sends must end up as a pin, not just the new ones: a run also adds any older record still marked `maps.in_list` false.
 - Each run's report says how many pins it added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
