@@ -110,11 +110,17 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "heritage",
         "textile",
         "weekday-only",
-        "food-nearby"
+        "food-nearby",
+        "gallery"
       ]
     },
     {
@@ -143,6 +149,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "christmas",
         "market",
@@ -176,11 +187,17 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "japan",
         "design",
         "indoor",
-        "free"
+        "free",
+        "gallery"
       ]
     },
     {
@@ -210,6 +227,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "market",
         "makers",
@@ -245,6 +267,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "film",
         "japan",
@@ -280,6 +307,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "music",
         "free",
@@ -315,6 +347,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "walk",
         "weekly-fixture",
@@ -350,6 +387,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "books",
         "sale",
@@ -386,6 +428,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "public-art",
         "walk",
@@ -420,11 +467,17 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "art",
         "indoor",
         "free",
-        "closed-mondays"
+        "closed-mondays",
+        "gallery"
       ]
     },
     {
@@ -454,6 +507,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "books",
         "social",
@@ -489,6 +547,11 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": "2026-12-15",
+      "maps": {
+        "in_list": false,
+        "list_name": null,
+        "added_on": null
+      },
       "tags": [
         "christmas",
         "market",
