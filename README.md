@@ -8,12 +8,16 @@ The point is not a long list. It is a short list you can act on, where every ent
 
 | Path | What it is |
 | --- | --- |
-| `spec/walk-for-happiness.md` | The spec for the digest, as given, verbatim. |
+| `spec/walk-for-happiness.md` | His original brief for the free events digest, as given, verbatim. |
+| `spec/free-events-digest.md` | Run spec for the free events digest. |
+| `spec/places-digest.md` | Run spec for the places digest. |
+| `spec/food-digest.md` | Run spec for the food digest. |
 | `places.json` | Every venue and event that has been verified. The digest reads this and appends to it. |
 | `sent-events.json` | What has already been sent, so a run never repeats itself. |
 | `digests/` | Each digest as it went out, one file per date. |
 | `taste-profile.json` | The seed places from his own Google Maps list, the pattern they describe, and the 70/30 mix rule. The reference for judging whether a place is in his mould or deliberately off it. |
 | `cheap-places.json` | The places digest's dataset: cheap places to eat and hang out, verified, with price, transit and cluster. |
+| `cheap-food.json` | The food digest's dataset: cheap-for-its-kind food, with the rating, the price and the comparator for every record. |
 
 ## The places digest
 
@@ -27,6 +31,14 @@ A second, separate digest, running weekly on Tuesdays. Where the events digest a
 - Verified against the place's own page or its Google Maps listing, with the date checked. No chain he can find in any mall, presented as a find.
 
 Records live in `cheap-places.json`, which carries `places`, `clusters`, `sent`, `do_not_repeat` and `considered_and_dropped`, mirroring the events dataset.
+
+## The food digest
+
+A third digest, weekly on Saturdays. Cheap food worth going out of your way for, leaning exotic, undiscovered, hawker and food-truck. Full rules in `spec/food-digest.md`.
+
+The bar, and the thing that quietly rots if it is not written down: **rating 4.3 or better, and cheap for what it is rather than cheap overall**. A RM12 bowl of something that normally costs RM25 is a hit; a RM6 plate of something that normally costs RM5 is not. Every record in `cheap-food.json` names its comparator, so a later run cannot drift into meaning "cheap" as a flat ringgit number.
+
+TikTok is an explicit discovery route here, not an optional extra: cheap deals, food trucks and undiscovered stalls show up there before anywhere else.
 
 ## The taste profile
 
