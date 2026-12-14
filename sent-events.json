@@ -57,6 +57,34 @@
       "venue": "Sunway Pyramid Convention Centre",
       "dates_sent": "2026-12-18 to 2026-12-27",
       "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "sun-bear-malaysia-2026",
+      "name": "Sun Bear Malaysia 2026/2027",
+      "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
+      "dates_sent": "2026-11-25 to 2027-01-10",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "galeri-petronas-first-glimpse-2026",
+      "name": "Galeri PETRONAS: First Glimpse",
+      "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
+      "dates_sent": "2026-08-28 to 2027-03-31",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "readiculous-book-club-2026-12-17",
+      "name": "Readiculous Book Club",
+      "venue": "Lot L3, 99C Jalan SS 25/2",
+      "dates_sent": "2026-12-17",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "christmas-wonderland-central-market-2026",
+      "name": "Christmas Wonderland at Central Market",
+      "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
+      "dates_sent": "2026-12-18 to 2026-12-21",
+      "sent_on": "2026-12-15"
     }
   ],
   "do_not_repeat": [
@@ -93,6 +121,26 @@
     {
       "name": "Comic Fiesta 2026, KLCC",
       "reason": "Ticketed, not free."
+    },
+    {
+      "name": "LEGO Pop-Up Store at 118 Mall",
+      "reason": "Surfaced on TikTok (public post, 1 week old). No organiser page with dates or admission, so nothing to verify against."
+    },
+    {
+      "name": "Chase Christmas Market at Alfa Bangsar, 19-20 Dec",
+      "reason": "Aggregator listing only; no organiser page found to confirm free entry."
+    },
+    {
+      "name": "A Little More Joy pop-up at Steppes Mont Kiara",
+      "reason": "Aggregator listing only; no organiser page found."
+    },
+    {
+      "name": "Mamee Monster activities at Sunway Pyramid, 16-20 Dec",
+      "reason": "News and aggregator coverage only; no organiser page confirming free entry and times."
+    },
+    {
+      "name": "ARTWAKA Subang Jaya, 17-19 Dec",
+      "reason": "Aggregator listing only; no organiser page found."
     }
   ]
 }
