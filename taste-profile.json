@@ -102,22 +102,61 @@
       "Value is judged on what you get for the price: the food, the activity, and how long it fills. Record all three.",
       "The rating bar from the food digest still applies: 4.3 or better on Google with a real review count.",
       "Name the comparator: what the same money buys elsewhere, or what the activity alone would cost."
-    ]
+    ],
+    "lean": "Non-console first. Board game cafes, tabletop and card games, karaoke, bowling, darts, arcades with a kitchen, and anything else where one spend covers food and something to do. Consoles are one variant, not the default: he said \"any more like this but not ps5 please\" on 15 Dec 2026."
   },
   "value_seeds": [
     {
-      "name": "ATO Gaming Cafe & Event Hall TTDI",
-      "area": "Kampung Sungai Penchala / TTDI, Kuala Lumpur",
-      "kind": "gaming cafe and event hall",
-      "price_level": "RM20-40 per person (Google, 38 reporters)",
-      "rating": 4.4,
-      "reviews": 474,
-      "address": "Jalan Sungai Penchala, Kampung Sungai Penchala, 60000 Kuala Lumpur",
-      "place_id": "ChIJyS4kLtNIwLERzbrHJQIVAMc",
-      "maps_url": "https://www.google.com/maps/place/ATO+Gaming+Cafe+%26+Event+Hall+TTDI/@3.1592147,101.6162567,17z",
-      "value_hook": "RM20 minimum spend per person buys an hour of console gaming on any console (PS4, PS5, Nintendo Switch), plus a board game list, alongside the cafe food. Verified on the venue's own menu page, 15 Dec 2026.",
-      "source_url": "https://ato.com.my/atocafe-menu",
-      "why_it_fits": "He sent this himself as the example: eat, then play, on one bill, and the price of the meal is the price of the afternoon."
+      "name": "ZZANG Korean Boardgame Cafe",
+      "area": "Desa Sri Hartamas, Kuala Lumpur",
+      "kind": "Korean board game cafe",
+      "rating": 4.9,
+      "reviews": 692,
+      "status": "OPERATIONAL on 2026-12-15",
+      "price": "RM15 per hour weekday, RM18 weekend; 3 hours RM39 weekday or RM49 weekend; a drink and a meal on top of the table fee",
+      "price_source": "lepakmou.com board game cafe guide, last updated 13 Nov 2026, citing TheSmartLocal May 2026",
+      "price_type": "dated (Nov 2026), not confirmed at the venue today",
+      "value_hook": "250+ imported Korean games plus Korean street food, private rooms for up to 8, open to 2am on Fri and Sat. Dinner and games in one stop, one bill.",
+      "address": "18-1 & 20-1, Jalan 24/70a, Desa Sri Hartamas, 50480 Kuala Lumpur",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=%EC%A7%B1+%EC%BD%94%EB%A6%AC%EC%95%84+%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84%EC%B9%B4%ED%8E%98+ZZANG+KOREAN+BOARDGAME+CAFE&query_place_id=ChIJoW0Sf0ZJzDERmEX2wQ2WTew"
+    },
+    {
+      "name": "Boards & Brews • by TD",
+      "area": "Bandar Sunway, Selangor",
+      "kind": "board game cafe",
+      "rating": 4.6,
+      "reviews": 172,
+      "status": "OPERATIONAL on 2026-12-15",
+      "price": "No table fee. Order at least one drink, RM14 to RM15, and the games are free",
+      "price_source": "lepakmou.com board game cafe guide, last updated 13 Nov 2026",
+      "price_type": "dated (Nov 2026), not confirmed at the venue today",
+      "value_hook": "The cheapest way to play for hours: one drink covers the table, so a long session costs the price of a coffee. Tue-Sun 2pm to 11.30pm, closed Monday.",
+      "address": "5D, Nadayu, 28 Dagang, Jalan PJS 11/7, Bandar Sunway, 47500 Subang Jaya",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Boards+%26+Brews+%E2%80%A2+by+TD&query_place_id=ChIJB7TnJY9MzDERMsC-3KsqKE4"
+    },
+    {
+      "name": "UnboxmoU | Boardgame Cafe",
+      "area": "SS15, Subang Jaya, Selangor",
+      "kind": "board game cafe with private rooms",
+      "rating": 4.8,
+      "reviews": 450,
+      "status": "OPERATIONAL on 2026-12-15",
+      "price": "RM25 unlimited on weekdays; weekend private room RM80 for 2 hours up to 5 people, RM108 up to 8",
+      "price_source": "lepakmou.com board game cafe guide, last updated 13 Nov 2026",
+      "price_type": "dated (Nov 2026), not confirmed at the venue today",
+      "value_hook": "130+ tabletop games, private rooms, Switch on request, outside food allowed. A short walk from the LRT, so no car needed.",
+      "address": "41A, Jalan SS 15/4b, SS15, 47500 Subang Jaya",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=UnboxmoU+%7C+Boardgame+Cafe&query_place_id=ChIJBZtlgc1NzDERTB5gRwYHmDY"
+    }
+  ],
+  "value_seeds_dropped": [
+    {
+      "name": "Vivae Board Game Cafe, Damansara Utama",
+      "reason": "Rating 4.5 but marked permanently closed on 2026-12-15."
+    },
+    {
+      "name": "Vivae Board Game Cafe Ampang",
+      "reason": "Rating 4.4 but marked temporarily closed on 2026-12-15."
     }
   ]
 }
