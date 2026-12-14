@@ -328,10 +328,11 @@
    "holds": "plain food finds"
   },
   "games_and_food": {
-   "name": null,
-   "url": null,
+   "name": "🎮 Games + Food",
+   "url": "https://maps.app.goo.gl/mgVeuGrhrQuR9xC38",
    "holds": "every value-category find, food first and activity first alike",
-   "status": "pending: he asked for it himself on 15 Dec 2026, \"save these as games + food list please\"; the task creating it reports the exact name and link, which get written in here and in all three specs"
+   "status": "live and verified on 2026-12-15: the share link resolves to the list, 7 places on it including Double Crit Cyber Cafe",
+   "companions": "🍜 KL Cheap Eats has 6 places; 🚶 Walk for Happiness unchanged"
   }
  }
 }
