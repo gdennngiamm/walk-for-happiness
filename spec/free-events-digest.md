@@ -31,7 +31,9 @@ A social post can show that a thing exists and roughly when. It cannot confirm f
 
 ## 3. How it verifies
 
-Load the organiser's own page and record: dates, hours, what exactly is free, the venue, the transit station and walking minutes, and `discovered_via`. Set `last_verified` to today. Anything older than about two weeks gets re-checked before it is used again.
+First, closure status for the venue, from Google Maps or the venue's own page. Closure status comes from **Google Maps or the venue's own page, never from a blog, a directory or a listing aggregator**, and it is checked before a place is reported at all. Aggregators keep dead venues trading for months; he caught one himself on 15 Dec 2026 (the ATO branch at Plaza Low Yat is permanently closed while listings still showed it open).
+
+Then load the organiser's own page and record: dates, hours, what exactly is free, the venue, the transit station and walking minutes, and `discovered_via`. Set `last_verified` to today. Anything older than about two weeks gets re-checked before it is used again.
 
 ## 4. Dedupe and the record of what was sent
 
