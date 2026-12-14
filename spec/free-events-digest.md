@@ -35,11 +35,31 @@ First, closure status for the venue, from Google Maps or the venue's own page. C
 
 Then load the organiser's own page and record: dates, hours, what exactly is free, the venue, the transit station and walking minutes, and `discovered_via`. Set `last_verified` to today. Anything older than about two weeks gets re-checked before it is used again.
 
-## 4. Dedupe and the record of what was sent
+## 4. The self-evaluation gate
+
+His design, 15 Dec 2026: "after you get all the places then you self evaluate it based on what you know about me then if okay then only add to the Google Maps list, and also tell me".
+
+The order is fixed and never reordered: gather, verify, **evaluate here**, then pin. Nothing reaches a Maps list, and nothing goes into the digest, before it passes this step.
+
+Judge every candidate against `taste-profile.json`, in his terms rather than the venue's:
+
+1. **In the mould, or the deliberate 30%?** Say which, and why. About 70% in his mould, about 30% deliberately off it.
+2. **Cheap for its kind?** The comparator, named, with both numbers and the date they were read.
+3. **Reachable from where he actually is?** Transit station, walking minutes, and whether it sits in a cluster he can do on one trip.
+4. **Would he be glad he went?** One line, in his terms. If it cannot be said in one line, the candidate is not ready.
+5. **Is there a reason he would not?** Crowds, a queue that makes it not worth the trip, a part of town he does not go to, a place that only works with a group, food he does not eat. A real reason either fails the candidate or travels with it as a caveat in the entry's own line.
+
+The verdict is `pass` or `fail`, with the reason, recorded on the record itself: `self_eval.verdict`, `self_eval.reason`, `self_eval.mould` (`in_mould` or `off_pattern`), `self_eval.checked_on`. A failed candidate goes to `considered_and_dropped` with the same fields, so a later run does not propose it again and he can see what was turned down if he disagrees.
+
+A candidate is not rescued by being interesting. A fail means no pin and no entry.
+
+The report is part of the run, not optional: what passed and went into which list, and briefly what failed and why.
+
+## 5. Dedupe and the record of what was sent
 
 Read `places.json` and `sent-events.json` from the repo before searching (use a cache-busting query string on the raw URL). Skip anything in `sent` unless it is a new edition or a new date window. `do_not_repeat` holds the weekly fixtures. Every rejected candidate goes into `considered_and_dropped` with the reason, so a later run does not re-propose it.
 
-## 5. Format
+## 6. Format
 
 Cluster first, dates second.
 - Lead with the walkable cluster, named by its area or station: "Chinatown / Pasar Seni", "Merdeka / Jalan Raja".
@@ -47,16 +67,16 @@ Cluster first, dates second.
 - Keep the date inside the cluster for anything that only runs certain days.
 - Every entry: name, venue, dates and hours, what is free, transit station plus walking minutes, source link.
 
-## 6. What it writes back
+## 7. What it writes back
 
-- `places.json`: upsert by `id`, with `cluster`, `maps` and `last_verified`. Add a cluster entry when a place fits no existing one.
+- `places.json`: upsert by `id`, with `cluster`, `maps`, `self_eval` and `last_verified`. Add a cluster entry when a place fits no existing one.
 - `sent-events.json`: append what went out, and any rejected candidate.
 - `digests/YYYY-MM-DD.md`: the digest as sent.
 - The shared Google Maps list "🚶 Walk for Happiness" (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8): every place the digest sends, added as a pin, plus any older record still marked `maps.in_list` false. Never create a second list.
-- The report says how many pins the run added, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
+- Only places that passed the gate in section 4 are pinned. The report says how many pins the run added, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor. The upload page renames a file that already exists, so do not use it for edits.
 
-## 7. When nothing clears the bar
+## 8. When nothing clears the bar
 
 Say so in one line and send nothing else. No padding with permanent malls, parks or anything already sent. A thin run is a correct run.
