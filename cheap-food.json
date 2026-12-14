@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-15",
+  "note": "Cheap food worth going out of your way for. The bar is in spec/food-digest.md: rating 4.3+ on Google, cheap for what it is rather than cheap overall, reachable, and open. Every record names its comparator.",
+  "places": [
+    {
+      "id": "mero-nepal-restaurant",
+      "name": "Mero Nepal Restaurant",
+      "cuisine": "Nepali",
+      "dish": "Momo, thukpa, dhal bhat set",
+      "price_now": "RM 1-20 per person (Google's crowd-reported range, 12 reporters)",
+      "comparator": {
+        "kind": "Nepali kitchen in KL",
+        "other_place": "de' Kasthamandap, The Robertson, Bukit Bintang",
+        "other_price": "RM 20-40 per person (menufyy menu listing)",
+        "verdict": "Cheap for its kind: the whole-person range here sits below where the other Nepali kitchen in KL starts."
+      },
+      "rating": 4.5,
+      "reviews": 256,
+      "area": "City Centre, Kuala Lumpur",
+      "cluster": "chinatown-pasar-seni",
+      "address": "27, Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+      "transit": {
+        "station": "Pasar Seni",
+        "lines": ["MRT Kajang Line", "LRT Kelana Jaya Line"],
+        "walk_minutes": 4,
+        "note": "On Jalan Tun H S Lee, a few minutes from the station and inside the Chinatown walk."
+      },
+      "opening_hours_note": "Closed at the time of the run; opens 9am.",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Mero+Nepal+Restaurant&query_place_id=ChIJtx20WtJJzDERJv8eQqMkmrM",
+      "discovered_via": "google",
+      "last_verified": "2026-12-15",
+      "first_sent": null,
+      "tags": ["exotic", "nepali", "cheap-for-kind", "chinatown", "momo"]
+    }
+  ],
+  "sent": [],
+  "do_not_repeat": [],
+  "considered_and_dropped": [
+    {
+      "name": "Uyghur Saray",
+      "reason": "Rating 4.8 with 524 reviews, but Google marks it permanently closed. Dropped however good the reviews were."
+    },
+    {
+      "name": "Dippers | Birria Tacos, USJ 9",
+      "reason": "Rating 4.3, birria tacos are exactly the exotic-and-cheap profile, but marked permanently closed. This is the kind of place the run should keep hunting for."
+    },
+    {
+      "name": "LaPARK Foodtrucks, Jalan Conlay",
+      "reason": "Food-truck park, rating 4.1 and marked permanently closed."
+    },
+    {
+      "name": "Meshrep China Xinjiang Muslim Cuisine, Jalan Inai",
+      "reason": "Rating 4.2, below the 4.3 bar."
+    },
+    {
+      "name": "S Double One Restaurant, Desa Sri Hartamas (Myanmar)",
+      "reason": "Rating 3.5, below the bar."
+    },
+    {
+      "name": "Thalluvandi Restaurant, Brickfields",
+      "reason": "Rating 3.7, below the bar."
+    },
+    {
+      "name": "Kabul Darbar, Ampang (Afghan)",
+      "reason": "Rating 4.5, but the prices are standard to high for the cuisine: chicken koobideh RM24.90, lamb koobideh RM32.90, naan RM4.90 on its delivery menu. Not cheap for its kind."
+    },
+    {
+      "name": "Sudanese Corner, One South, Seri Kembangan",
+      "reason": "Rating 4.8 and genuinely exotic, but no menu price could be verified in the run. Held, not rejected: worth a second look with a price source."
+    },
+    {
+      "name": "ZAYYAR Restoran (Burmese), Jalan Silang",
+      "reason": "Rating 4.3 clears the bar, but no price could be verified. Held."
+    },
+    {
+      "name": "Aung Nan Daw Restaurant (Burmese), Lebuh Pudu",
+      "reason": "Rating 4.4 clears the bar, but no price could be verified. Held."
+    },
+    {
+      "name": "Hadramawt Kitchen, Bangsar (Yemeni)",
+      "reason": "Rating 4.9 with 727 reviews, and the delivery menu has cheap entry points (plain lamb soup RM3, lentil soup RM14, Arabic salad RM14), but the main dishes were not priced in the run, so cheap-for-its-kind could not be shown. Held."
+    }
+  ]
+}
