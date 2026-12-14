@@ -12,7 +12,21 @@ Food places in KL or nearby Selangor that are cheap **for what they are**, with 
 - Undiscovered and new places, hawker stalls, food trucks, market stalls.
 - Deals that surface on TikTok before anywhere else.
 - **Underrepresented cuisines.** The kitchens KL has only a handful of: Uyghur, Afghan, Sudanese, Ethiopian, Burmese, Georgian, Uzbek, Iranian, Nepali, Sri Lankan, Bangladeshi, West African, Levantine, Central Asian, Latin American beyond Mexican, and regional Chinese that is not Cantonese. A cuisine counts as underrepresented when KL has only a few places serving it, so the run keeps hunting new ones rather than settling into the same names it has already found. This sweep exists because he reacted to the Mero Nepal find with "find like these but for other cuisine please" (15 Dec 2026), so it is a standing category, not a lucky hit. Same bar as everything else: 4.3 or better, cheap for what it is against a named comparator, open, and worth the trip.
-- **Food plus an activity, value for money.** His category, seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI: "you get a lot of value for your money, you get food and also gaming or like an activity", then narrowed the same night with "any more like this but not ps5 please". **Non-console first:** board game cafes, tabletop and card games, karaoke with food, bowling, darts, arcades with a kitchen, and anything else where one spend covers eating and doing. Consoles are one variant, not the default. The bar is value rather than raw cheapness: one spend buys both, and the record says what you get for the price and how long it fills. The rating bar still applies.
+- **Food plus an activity, value for money.** His category, seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI, then narrowed by him the same night to one shape: "where you pay for food and then get other types of entertainment for free or something".
+
+**Two kinds. Every entry in the digest says which one it is.**
+
+**Food first — the model, ranked first.** You spend on food and the entertainment comes with that spend, not as a second ticket. ATO Gaming Cafe (RM20 of food per head buys an hour of console), Boards & Brews (one drink minimum, the games are free), a yakiniku buffet where the live music and the magic run around the tables. A candidate in this shape outranks anything in the second shape.
+
+**Activity first — worth having, ranked lower.** You pay an hourly or per-head activity rate, and food is available, discounted or a free snack alongside it. A carnival games bar with a ticketed play session and 10% off the food, a board game cafe with a table fee and a kitchen, a cyber cafe charging by the hour. Kept, but never above a food-first find in the same digest, and labelled so the two never blur.
+
+Not a gaming category: karaoke rooms that serve food, pool and snooker halls with a kitchen, bowling, arcades, sim racing, mini golf, laser tag, escape rooms, board game libraries with real food, anything where spending on food buys a couple of hours of something to do. Consoles are one variant among many.
+
+**Every digest carries at least one entry that is not gaming at all**, so the category cannot collapse back into console cafes. An unusual hook outranks another console cafe: an arcade, a pool hall with a kitchen, a racing rig, a board game library with real food.
+
+**The price end is set by Double Crit Cyber Cafe**, which he picked out himself on 15 Dec 2026 ("the double crit one is very good"): PC from RM6 an hour, PS5 RM15, Switch 2 RM10, 4.9 from 82 reviews. Cheap per hour with a real setup is the thing he reacted to. Any entry asking RM20 or more per head per hour has to justify itself against that rate in the entry itself, naming what the extra money buys, and it never leads the digest on price. This sets the price end, not the tier order.
+
+The bar is value rather than raw cheapness: the record says what the food costs, what the activity adds on top (nothing, in the food-first case), and how long it fills. The rating bar still applies.
 
 The bar, all three required:
 
@@ -46,26 +60,50 @@ Order matters. Do these in this order.
 6. **The comparator** price, from a second place of the same cuisine or the same dish, fetched in the same run. This requirement does not relax: it is what stops cheap drifting into cheap overall.
 7. `last_verified` on every record.
 
-## 4. Dedupe and the record of what was sent
+## 4. The self-evaluation gate
+
+His design, 15 Dec 2026: "after you get all the places then you self evaluate it based on what you know about me then if okay then only add to the Google Maps list, and also tell me".
+
+The order is fixed and never reordered: gather, verify, **evaluate here**, then pin. Nothing reaches a Maps list, and nothing goes into the digest, before it passes this step.
+
+Judge every candidate against `taste-profile.json`, in his terms rather than the venue's:
+
+1. **In the mould, or the deliberate 30%?** Say which, and why. About 70% in his mould, about 30% deliberately off it.
+2. **Cheap for its kind?** The comparator, named, with both numbers and the date they were read.
+3. **Reachable from where he actually is?** Transit station, walking minutes, and whether it sits in a cluster he can do on one trip.
+4. **Would he be glad he went?** One line, in his terms. If it cannot be said in one line, the candidate is not ready.
+5. **Is there a reason he would not?** Crowds, a queue that makes it not worth the trip, a part of town he does not go to, a place that only works with a group, food he does not eat. A real reason either fails the candidate or travels with it as a caveat in the entry's own line.
+
+The verdict is `pass` or `fail`, with the reason, recorded on the record itself: `self_eval.verdict`, `self_eval.reason`, `self_eval.mould` (`in_mould` or `off_pattern`), `self_eval.checked_on`. A failed candidate goes to `considered_and_dropped` with the same fields, so a later run does not propose it again and he can see what was turned down if he disagrees.
+
+A candidate is not rescued by being interesting. A fail means no pin and no entry.
+
+The report is part of the run, not optional: what passed and went into which list, and briefly what failed and why.
+
+## 5. Dedupe and the record of what was sent
 
 Read `cheap-food.json` from the repo before searching. Skip anything in `sent`.
 
 - Rejected candidates go into `considered_and_dropped` with the reason: rating below 4.3, closed, or price not cheap for its kind.
 - Candidates that clear the rating but lack a price go into `held`, not into `considered_and_dropped`. They are re-checked by the next run under the dated-price rule, and only dropped once a price is found and fails, or two runs fail to price them.
 
-## 5. Format
+## 6. Format
 
 Cluster first, same as the other two digests: name the pocket by area or station and say what the walk between stops is. Each entry: name, cuisine and the dish to order, the price and what it is being compared against, rating with review count, transit plus walking minutes, and the source link. Say which entries are the off-pattern ones.
 
-## 6. What it writes back
+## 7. What it writes back
 
-- `cheap-food.json`: upsert by `id` with `cuisine`, `dish`, `price_now`, `comparator`, `rating`, `reviews`, `cluster`, `transit`, `source_url`, `discovered_via`, `last_verified`; append to `sent` and `considered_and_dropped`.
+- `cheap-food.json`: upsert by `id` with `cuisine`, `dish`, `price_now`, `comparator`, `rating`, `reviews`, `cluster`, `transit`, `source_url`, `discovered_via`, `self_eval`, `last_verified`; append to `sent` and `considered_and_dropped`, carrying `self_eval` on the rejected ones too.
 - `digests/food-YYYY-MM-DD.md`: the digest as sent.
-- The **food** Maps list, **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9), separate from the walk list. Every food place the digest sends becomes a pin there, plus any older record still marked `maps.in_list` false. Never put food finds into the walk list, and never create a second list of either kind.
-- The report says how many pins the run added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
+- The Maps pins, routed by kind across exactly three lists and never more:
+  - **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9) for plain food finds, a place you go to eat.
+  - **The games-and-food list** for every value-category find, both tiers. He asked for it in his own words on 15 Dec 2026: "save these as games + food list please". It is the other task's list; its exact name and link get filled in here the moment that task reports them, and until then a run puts value-category pins nowhere rather than guessing at the wrong list.
+  - **"🚶 Walk for Happiness"** (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8) never takes food finds.
+  Every place a digest sends becomes a pin on its list, plus any older record still marked `maps.in_list` false. Never create a second list of any kind.
+- Only places that passed the gate in section 4 are pinned. The report says how many pins the run added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor.
 
-## 7. When nothing clears the bar
+## 8. When nothing clears the bar
 
 Say so plainly, name what failed and why, and give the count of candidates checked. A run that verifies ten places and passes one is a good run, and the report says exactly that.
