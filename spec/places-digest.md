@@ -25,6 +25,8 @@ Google search and Google Maps, TikTok as public post pages, Instagram as a manua
 
 Closure status first: open the Google Maps listing and read `business_status` before anything else. A place marked permanently or temporarily closed is dropped, whatever else it has going for it.
 
+Closure status comes from **Google Maps or the venue's own page, never from a blog, a directory or a listing aggregator**, and it is checked before a place is reported at all. Aggregators keep dead venues trading for months; he caught one himself on 15 Dec 2026 (the ATO branch at Plaza Low Yat is permanently closed while listings still showed it open).
+
 Two sources per place where possible: the place's own page or its Google Maps listing for existence, hours, closure status and rating, and a price source for the cost (the venue's own menu, or its delivery listing on foodpanda or Grab). Record the date checked.
 
 ## 4. Dedupe and the record of what was sent
