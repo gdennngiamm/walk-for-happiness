@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "source": {
+    "list_name": "Proactive",
+    "url": "https://maps.app.goo.gl/d1eoF8bYuv9bb4Ur6",
+    "owner": "Gden Ngiam",
+    "places_count": 5,
+    "read_on": "2026-12-15",
+    "note": "His own Google Maps list, shared as the seed. It is the definition of what he likes, so every candidate is measured against it."
+  },
+  "pattern": {
+    "summary": "Free to walk into, lots to look at, and indoors when the weather turns. Three of the five are malls he can wander for an hour without spending, one is a free museum, one is a free cultural building with exhibitions. Nothing on the list is a restaurant, a cafe or a paid attraction, and everything sits in the Bukit Bintang / Imbi / Pudu pocket of central KL, reachable on the MRT and walkable between stops.",
+    "signals": [
+      "Free or near-free entry: the cost of being there is zero, and spending is optional.",
+      "Browsable: shops, exhibits, things to look at, so the visit works alone and without an appointment.",
+      "Indoor or covered: a wet-afternoon option that still gets steps in.",
+      "Central and transit-served: MRT or monorail within a short walk, several places in one trip.",
+      "Discovery-flavoured: a new mall, a tech mall, a craft museum, a cultural centre. He is going to look, not to buy."
+    ],
+    "what_is_out": [
+      "Anywhere the entry itself costs money, unless it is a small, named exception a run can justify.",
+      "Sit-down restaurants with no browsing or walking attached.",
+      "Anything far from transit in a spot with nothing else around it.",
+      "Chains he can find in any mall, presented as a find."
+    ]
+  },
+  "mix_rule": {
+    "in_mould": "about 70% of each batch",
+    "off_pattern": "about 30% of each batch",
+    "quote": "don't be afraid to mix it up like 30%",
+    "how_to_apply": "The off-pattern third is deliberate, not filler: a different kind of place, a different pocket of the city, or a thing he has never asked for. It still has to pass the price and transit bar, and the digest says which entries are the off-pattern ones and why they are worth the detour."
+  },
+  "seeds": [
+    {
+      "name": "TUAH 1895 • Bukit Bintang City Centre",
+      "area": "Bukit Bintang, Kuala Lumpur",
+      "kind": "shopping mall",
+      "price_level": null,
+      "price_note": "Free to walk in; spend optional.",
+      "address": "Plaza Tuah 1895, 2, Jln Hang Tuah, Bukit Bintang, 55100 Kuala Lumpur",
+      "rating": 4.5,
+      "place_id": "ChIJI0m3LNI3zDEReIACpyVRHE8",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=TUAH+1895+%E2%80%A2+Bukit+Bintang+City+Centre&query_place_id=ChIJI0m3LNI3zDEReIACpyVRHE8",
+      "why_it_fits": "A new mall in the BBCC development, next to LaLaport, on the Hang Tuah LRT and monorail."
+    },
+    {
+      "name": "Plaza Low Yat",
+      "area": "Bukit Bintang, Kuala Lumpur",
+      "kind": "shopping mall (tech)",
+      "price_level": null,
+      "price_note": "Free to walk in; spend optional.",
+      "address": "7, Jalan Bintang off Jalan Bukit Bintang, Bukit Bintang, 55100 Kuala Lumpur",
+      "rating": 4.2,
+      "place_id": "ChIJYYacASk2zDERh3Iqf0NTR1g",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Plaza+Low+Yat&query_place_id=ChIJYYacASk2zDERh3Iqf0NTR1g",
+      "why_it_fits": "The tech mall. Browsing floors of phones, parts and repairs costs nothing."
+    },
+    {
+      "name": "Berjaya Times Square",
+      "area": "Imbi, Kuala Lumpur",
+      "kind": "shopping mall",
+      "price_level": null,
+      "price_note": "Free to walk in; spend optional.",
+      "address": "1, Jln Imbi, Bukit Bintang, 55100 Kuala Lumpur",
+      "rating": 4.3,
+      "place_id": "ChIJQ47BkCg2zDER3BvZuEV9la8",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Berjaya+Times+Square&query_place_id=ChIJQ47BkCg2zDER3BvZuEV9la8",
+      "why_it_fits": "Big, easy to spend an hour in, connected to the Imbi monorail."
+    },
+    {
+      "name": "Kuala Lumpur Craft Museum",
+      "area": "Jalan Conlay, Kuala Lumpur",
+      "kind": "museum (handicraft)",
+      "price_level": null,
+      "price_note": "Free entry.",
+      "address": "Kompleks Kraf, Kuala Lumpur, 50450 Kuala Lumpur",
+      "rating": 4.5,
+      "place_id": "ChIJlfq9o4o3zDERT57sxFWOggg",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Kuala+Lumpur+Craft+Museum&query_place_id=ChIJlfq9o4o3zDERT57sxFWOggg",
+      "why_it_fits": "The free museum on his list. Batik, wood, silver, in a building that is itself worth the walk."
+    },
+    {
+      "name": "Wisma Kebudayaan Soka Gakkai Malaysia (WKSGM)",
+      "area": "Imbi, Kuala Lumpur",
+      "kind": "cultural landmark",
+      "price_level": null,
+      "price_note": "Free entry to the exhibitions.",
+      "address": "No. 243, Jalan Bukit Bintang, Imbi, 55100 Kuala Lumpur",
+      "rating": 4.8,
+      "place_id": "ChIJgU1IOjI2zDERtdkahHoWYKo",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Wisma+Kebudayaan+Soka+Gakkai+Malaysia+%28WKSGM%29&query_place_id=ChIJgU1IOjI2zDERtdkahHoWYKo",
+      "why_it_fits": "Free cultural building with rotating exhibitions, a few minutes from Berjaya Times Square."
+    }
+  ]
+}
