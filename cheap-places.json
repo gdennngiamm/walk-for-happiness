@@ -6,5 +6,10 @@
   "clusters": {},
   "sent": [],
   "do_not_repeat": [],
-  "considered_and_dropped": []
+  "considered_and_dropped": [],
+  "maps_list": {
+    "name": "🚶 Walk for Happiness",
+    "url": "https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8",
+    "note": "One shared list of everywhere worth going. Both digests append to it. Never create a second list."
+  }
 }
