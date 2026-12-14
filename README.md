@@ -112,6 +112,9 @@ Area first, dates second. This is how he asked for it on 15 Dec 2026: "I like ho
 
 New places do not only live in digests. After a place clears the verification bar it also goes into the shared Google Maps list on his account, so the collection accumulates and can be opened on a phone.
 
+- The list is **"🚶 Walk for Happiness"** on gdennngiamm@gmail.com: https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8
+- It is one list of everywhere worth going, and both digests append to it. Never create a second list.
+
 - `maps.in_list` says whether it is in yet; `maps.list_name` records which list; `maps.added_on` records the date.
 - A run adds every record still marked `false`, not just the ones it found that day, so anything missed gets caught up.
 - If the list is not there or cannot be reached, the run says so in its report. It never skips the step quietly.
