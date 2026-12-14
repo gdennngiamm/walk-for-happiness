@@ -147,6 +147,20 @@
       "value_hook": "130+ tabletop games, private rooms, Switch on request, outside food allowed. A short walk from the LRT, so no car needed.",
       "address": "41A, Jalan SS 15/4b, SS15, 47500 Subang Jaya",
       "maps_url": "https://www.google.com/maps/search/?api=1&query=UnboxmoU+%7C+Boardgame+Cafe&query_place_id=ChIJBZtlgc1NzDERTB5gRwYHmDY"
+    },
+    {
+      "name": "Outreach Coffee - Bukit Bintang",
+      "area": "Bukit Bintang, Kuala Lumpur",
+      "kind": "chess cafe",
+      "rating": 4.8,
+      "reviews": 78,
+      "status": "OPERATIONAL on 2026-12-15",
+      "price": "Not verified. A drink is the entry cost; the chess and board games are there to ask for.",
+      "price_source": "checkmateirl.com venue page, read 2026-12-15",
+      "price_type": "price not verified; hours verified",
+      "value_hook": "Books, chess sets and a board game on Jalan Bukit Bintang, Mon-Sun 08:00-21:00. Ask the staff for the chess set. A coffee buys an afternoon of chess, which is the food-plus-activity shape without a console anywhere.",
+      "address": "1, Jln Bukit Bintang, Bukit Bintang, 55100 Kuala Lumpur",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Outreach+Coffee+-+Bukit+Bintang"
     }
   ],
   "value_seeds_dropped": [
@@ -157,6 +171,39 @@
     {
       "name": "Vivae Board Game Cafe Ampang",
       "reason": "Rating 4.4 but marked temporarily closed on 2026-12-15."
+    },
+    {
+      "name": "Atom Square, Sungei Wang Plaza",
+      "reason": "Rating 3.4 from 58 reviews on 2026-12-15, below the 4.3 bar."
+    }
+  ],
+  "area_preference": {
+    "named_by_him": [
+      "Bukit Bintang",
+      "KL Sentral"
+    ],
+    "when": "2026-12-15, twice",
+    "what_to_do": "Weight the value category, and new places generally, toward what he can reach from these. Bukit Bintang is already his densest cluster on the walk list.",
+    "kl_sentral": "Nothing solid has been verified there yet. Do not invent a place for the area; say plainly when a run finds nothing."
+  },
+  "place_leads": [
+    {
+      "name": "GMBB Reading Corner",
+      "area": "GMBB, Jalan Robertson, Bukit Bintang",
+      "rating": 4.6,
+      "reviews": 5,
+      "verified": "GMBB's own directory page: Level 3, Monday to Sunday 11:00-20:00, a cosy space for books and readers, open for public use. Read 2026-12-15.",
+      "caveat": "The board-game-cafe framing and the RM20-per-head figure that came with the lead are not on GMBB's page, so they are unverified. What is verified is a free reading space inside a mall already on his walk list.",
+      "next_step": "Confirm on site or by phone whether games are played there and whether there is a charge."
+    },
+    {
+      "name": "Ani Honbu @ Sungei Wang Plaza",
+      "area": "JUMPA, ground floor, Sungei Wang, Bukit Bintang",
+      "rating": 4.9,
+      "reviews": 600,
+      "verified": "Google listing, operational, 4.9 from 600 reviews, read 2026-12-15.",
+      "caveat": "A tabletop and hobby shop, not a cafe, so it fits his browsable-and-free mould rather than the food-plus-activity one.",
+      "next_step": "Places digest candidate for the Bukit Bintang cluster."
     }
   ]
 }
