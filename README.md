@@ -40,6 +40,12 @@ The bar, and the thing that quietly rots if it is not written down: **rating 4.3
 
 TikTok is an explicit discovery route here, not an optional extra: cheap deals, food trucks and undiscovered stalls show up there before anywhere else.
 
+Two standing categories. **Underrepresented cuisines** is the first: the kitchens KL has only a handful of (Uyghur, Afghan, Sudanese, Ethiopian, Burmese, Georgian, Uzbek, Iranian, Nepali, Sri Lankan, Bangladeshi, West African, Levantine, Central Asian, Latin beyond Mexican, regional Chinese that is not Cantonese), swept every run, with the same bar as everything else. It exists because he reacted to the Mero Nepal find with "find like these but for other cuisine please".
+
+The second is **food plus an activity, value for money**: board game cafes, gaming lounges, karaoke with food, bowling, arcades with a kitchen. He seeded it on 15 Dec 2026 with ATO Gaming Cafe in TTDI, where RM20 minimum spend per person buys an hour of console gaming alongside the food. The bar there is value rather than raw cheapness: what you get for the price, food plus activity, and how long it fills.
+
+Prices: a current menu or delivery price is the first choice. When none exists, a dated price from a recent TikTok, review or photographed menu board is allowed, provided the record names the source and the date, and the digest says which prices were confirmed today and which are dated. Closure status is checked before anything else in every run.
+
 ## The taste profile
 
 `taste-profile.json` holds the five places from his own Google Maps list, read on 15 Dec 2026, plus what they add up to: free to walk into, lots to look at, indoors when it rains, central and on transit. Three malls, a free museum and a free cultural building, all in the Bukit Bintang / Imbi pocket.
@@ -124,8 +130,10 @@ Area first, dates second. This is how he asked for it on 15 Dec 2026: "I like ho
 
 New places do not only live in digests. After a place clears the verification bar it also goes into the shared Google Maps list on his account, so the collection accumulates and can be opened on a phone.
 
-- The list is **"🚶 Walk for Happiness"** on gdennngiamm@gmail.com: https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8
-- It is one list of everywhere worth going, and both digests append to it. Never create a second list.
+- The walk list is **"🚶 Walk for Happiness"** on gdennngiamm@gmail.com: https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8. The free events digest and the places digest both append to it.
+- Food finds go to **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9), a separate list. Food never goes into the walk list, and events and places never go into the food list.
+- Every place a digest sends must end up as a pin, not just the new ones: a run also adds any older record still marked `maps.in_list` false.
+- Each run's report says how many pins it added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 - `maps.in_list` says whether it is in yet; `maps.list_name` records which list; `maps.added_on` records the date.
 - A run adds every record still marked `false`, not just the ones it found that day, so anything missed gets caught up.
