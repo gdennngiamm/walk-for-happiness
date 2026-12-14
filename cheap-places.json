@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-15",
+  "note": "Cheap places to eat and hang out in KL and nearby Selangor, found by the places digest. Verified against the place's own page or its Google Maps listing, with the price recorded as the cheapest thing that gets you in the door. The five seeds live in taste-profile.json and are not re-suggested.",
+  "places": [],
+  "clusters": {},
+  "sent": [],
+  "do_not_repeat": [],
+  "considered_and_dropped": []
+}
