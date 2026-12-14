@@ -44,7 +44,7 @@ Two standing categories. **Underrepresented cuisines** is the first: the kitchen
 
 The food digest also sources from **KL Foodie** and **Eat Drink KL** (first to break new places), **Xiaohongshu** (cheap eats weeks before the English blogs, strongest for the exotic end), **Google Maps sorted by newest with a 4.3 filter** (places nobody has written up), and **foodpanda or Grab** for current prices. Instagram stays a manual check because its search does not load.
 
-The second standing category is **food plus an activity, value for money**, leaning non-console: board game cafes, tabletop and card games, karaoke, bowling, darts, arcades with a kitchen: board game cafes, gaming lounges, karaoke with food, bowling, arcades with a kitchen. He seeded it on 15 Dec 2026 with ATO Gaming Cafe in TTDI, where RM20 minimum spend per person buys an hour of console gaming alongside the food. The bar there is value rather than raw cheapness: what you get for the price, food plus activity, and how long it fills.
+The second standing category is **food plus an activity, value for money**, in two labelled kinds. **Food first** is the model and ranks first: you spend on food and the entertainment comes with that spend, the way ATO Gaming Cafe in TTDI gives an hour of console for RM20 of food per head, or Boards & Brews gives free games for a one-drink minimum. **Activity first** ranks lower: you pay an hourly or per-head activity rate and food is on sale or discounted, like a carnival games bar with a ticketed session and 10% off the food. His words, 15 Dec 2026: "where you pay for food and then get other types of entertainment for free or something". Not a gaming category, consoles are one variant, and every digest carries at least one entry that is not gaming at all. The bar there is value rather than raw cheapness: what you get for the price, and how long it fills.
 
 Prices: a current menu or delivery price is the first choice. When none exists, a dated price from a recent TikTok, review or photographed menu board is allowed, provided the record names the source and the date, and the digest says which prices were confirmed today and which are dated. Closure status is checked before anything else in every run.
 
@@ -97,6 +97,7 @@ One record per verified place or event. Fields:
 | `transit` | `station`, `lines`, `walk_minutes`, `note`. Every entry has one. |
 | `source_url` | The organiser's own page: the page the facts were verified against. |
 | `discovered_via` | How the run found it: `google`, `tiktok`, `instagram`, `organiser`, `other`. |
+| `self_eval` | `verdict` (`pass` or `fail`), `reason`, `mould` (`in_mould` or `off_pattern`), `checked_on`. The run's own judgement against his taste profile, written before anything is pinned. |
 | `maps` | `in_list`, `list_name`, `added_on`. Whether the place is in the shared Google Maps list yet, so a run can catch up on anything missed. |
 | `last_verified` | The date the source was last loaded and the details confirmed. |
 | `first_sent` | The date it first went into a digest, or `null`. |
@@ -128,12 +129,33 @@ Area first, dates second. This is how he asked for it on 15 Dec 2026: "I like ho
 - A place that stands alone gets its own cluster line with its station rather than being forced into a cluster it does not belong to.
 - Group by cluster in `places.json` too: add the new cluster to `clusters` when a place does not fit an existing one.
 
+## The self-evaluation gate
+
+His design, 15 Dec 2026, for all three digests: "after you get all the places then you self evaluate it based on what you know about me then if okay then only add to the Google Maps list, and also tell me". And then: "save this to all automation in that GitHub please".
+
+The order never changes: gather, verify, judge, pin, report. A candidate that fails the judgement is not pinned and does not go out, however interesting it is.
+
+The five questions, answered against `taste-profile.json` and written down on the record:
+
+1. In the mould, or the deliberate 30%? Say which, and why.
+2. Cheap for its kind? The comparator, named, with both numbers and the date read.
+3. Reachable from where he actually is? Station, walking minutes, and whether it joins a cluster he can do in one trip.
+4. Would he be glad he went? One line, in his terms. If it cannot be said in one line, it is not ready.
+5. Is there a reason he would not? Crowds, a queue that makes the trip not worth it, a part of town he does not go to, a place that only works with a group, food he does not eat. A real reason either fails the candidate or travels with it as a caveat in its own line.
+
+Every verdict is recorded, pass and fail alike, with the reason and the date. Fails go into `considered_and_dropped` so a later run does not propose them again and he can see what was turned down if he disagrees.
+
+The report that ends a run is part of the run: what passed and went into which Maps list, and briefly what failed and why.
+
 ## The Google Maps list
 
-New places do not only live in digests. After a place clears the verification bar it also goes into the shared Google Maps list on his account, so the collection accumulates and can be opened on a phone.
+New places do not only live in digests. After a place clears the verification bar and passes the self-evaluation gate, it goes into the matching Google Maps list on his account, so the collection accumulates and can be opened on a phone.
 
-- The walk list is **"🚶 Walk for Happiness"** on gdennngiamm@gmail.com: https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8. The free events digest and the places digest both append to it.
-- Food finds go to **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9), a separate list. Food never goes into the walk list, and events and places never go into the food list.
+- There are exactly three lists, each with its own job. Never create a second of any of them.
+  - **"🚶 Walk for Happiness"** on gdennngiamm@gmail.com: https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8. Free events and places.
+  - **"🍜 KL Cheap Eats"**: https://maps.app.goo.gl/px68MoPftirvRc1u9. Plain food finds.
+  - **The games-and-food list**, which he asked for himself on 15 Dec 2026: "save these as games + food list please". Every value-category find goes here, food first and activity first alike, not to Cheap Eats. The exact name and link are filled in here once the task creating it reports them.
+- Routing is by kind: an event or a place you go to be in goes to the walk list, a place you go to eat goes to Cheap Eats, a place where spending on food buys an activity (or the other way round) goes to the games-and-food list. A find never goes to two lists.
 - Every place a digest sends must end up as a pin, not just the new ones: a run also adds any older record still marked `maps.in_list` false.
 - Each run's report says how many pins it added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
@@ -147,6 +169,8 @@ New places do not only live in digests. After a place clears the verification ba
 1. Find candidates by searching Google, TikTok and Instagram for the current month and year, plus the organiser pages already in `places.json`.
 2. Check `sent-events.json` and skip anything already sent, unless it is a genuinely new edition or a new date window.
 3. Verify each candidate against the organiser's own page. Then upsert by `id`: add the new record, or update `dates`, `hours`, `free_detail`, `source_url`, `discovered_via` and `last_verified` on an existing one.
-4. Write the digest, grouped by date, with transit and walking minutes on every entry.
-5. Add every new place to the shared Google Maps list and set its `maps` fields.
-6. Append what went out to `sent-events.json`, save the digest text under `digests/`, and commit to `main`.
+4. Judge every candidate against the taste profile, in the five questions above, and record the verdict and reason on the record. Fails stop here.
+5. Write the digest, grouped by date, with transit and walking minutes on every entry.
+6. Add every place that passed to its Maps list and set its `maps` fields.
+7. Append what went out to `sent-events.json`, save the digest text under `digests/`, and commit to `main`.
+8. Report what passed, what failed and why.
