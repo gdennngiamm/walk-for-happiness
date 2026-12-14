@@ -1,11 +1,93 @@
 {
   "schema_version": 1,
   "updated": "2026-12-15",
+  "clusters": {
+    "chinatown-pasar-seni": {
+      "label": "Chinatown / Pasar Seni",
+      "station": "Pasar Seni",
+      "lines": [
+        "MRT Kajang Line",
+        "LRT Kelana Jaya Line"
+      ],
+      "walk_note": "People Textile is on Petaling Street and Central Market is 5 minutes away at the end of Jalan Hang Kasturi; the food streets sit between them."
+    },
+    "merdeka-jalan-raja": {
+      "label": "Merdeka / Jalan Raja",
+      "station": "Masjid Jamek",
+      "lines": [
+        "LRT Ampang Line",
+        "LRT Sri Petaling Line",
+        "LRT Kelana Jaya Line"
+      ],
+      "walk_note": "Dataran DBKL and Bangunan Sultan Abdul Samad are both on Jalan Raja, a few minutes apart on foot."
+    },
+    "bukit-bintang": {
+      "label": "Bukit Bintang / LaLaport",
+      "station": "Bukit Bintang or Hang Tuah",
+      "lines": [
+        "MRT Kajang Line",
+        "LRT Ampang Line",
+        "LRT Sri Petaling Line",
+        "KL Monorail"
+      ],
+      "walk_note": "GMBB is on Jalan Robertson and LaLaport BBCC is about 15 minutes on foot through the Bukit Bintang streets; Hang Tuah serves both."
+    },
+    "klcc": {
+      "label": "KLCC",
+      "station": "Persiaran KLCC",
+      "lines": [
+        "MRT Putrajaya Line"
+      ],
+      "walk_note": "Ombak KLCC sits at the edge of KLCC park, so the park loop is the walk."
+    },
+    "damansara-heights": {
+      "label": "Damansara Heights",
+      "station": "Pusat Bandar Damansara",
+      "lines": [
+        "MRT Kajang Line"
+      ],
+      "walk_note": "The mall is straight off the station link bridge; the activation is indoors on Level 2."
+    },
+    "cochrane-mytown": {
+      "label": "Cochrane / MyTOWN",
+      "station": "Cochrane",
+      "lines": [
+        "MRT Kajang Line"
+      ],
+      "walk_note": "The market is inside the station's underground linkway, so there is no walk at all."
+    },
+    "mid-valley": {
+      "label": "Mid Valley",
+      "station": "Abdullah Hukum",
+      "lines": [
+        "LRT Kelana Jaya Line",
+        "KTM Port Klang Line"
+      ],
+      "walk_note": "About 8 minutes of sheltered walking from the station through KL Eco City and The Gardens."
+    },
+    "bandar-sunway": {
+      "label": "Bandar Sunway",
+      "station": "Sunway Lagoon (BRT)",
+      "lines": [
+        "BRT Sunway Line"
+      ],
+      "walk_note": "The convention centre is at the far end of Sunway Pyramid; the canopy walkway from the BRT station keeps it covered."
+    },
+    "pj-ss25": {
+      "label": "PJ SS25 / Taman Bukit Emas",
+      "station": "Taman Bahagia",
+      "lines": [
+        "LRT Kelana Jaya Line"
+      ],
+      "walk_note": "A shoplot strip on Jalan SS 25/2; nothing else in this list is nearby."
+    }
+  },
   "places": [
     {
       "id": "people-textile-exhibition-2026",
       "name": "People Textile (Kedai Kain People) Exhibition",
       "kind": "exhibition",
+      "cluster": "chinatown-pasar-seni",
       "area": "Chinatown, Kuala Lumpur",
       "venue": "People Textile, 13-15 Jalan Petaling",
       "free": true,
@@ -39,6 +121,7 @@
       "id": "jumanji-open-world-2026",
       "name": "Jumanji: Open World - A Christmas Adventure",
       "kind": "event",
+      "cluster": "damansara-heights",
       "area": "Damansara Heights, Kuala Lumpur",
       "venue": "Pavilion Damansara Heights, Level 2 Concourse",
       "free": true,
@@ -71,6 +154,7 @@
       "id": "omocha-japanese-toys-today-kl-2026",
       "name": "OMOCHA: Japanese Toys Today",
       "kind": "exhibition",
+      "cluster": "bukit-bintang",
       "area": "Bukit Bintang, Kuala Lumpur",
       "venue": "GMBB, 2 Jalan Robertson",
       "free": true,
@@ -103,6 +187,7 @@
       "id": "public-market-christmas-mytown-2026",
       "name": "Public Market: Christmas Edition at MyTOWNKL",
       "kind": "market",
+      "cluster": "cochrane-mytown",
       "area": "Cheras, Kuala Lumpur",
       "venue": "MyTOWN Shopping Centre, MRT tunnel",
       "free": true,
@@ -137,6 +222,7 @@
       "id": "weekend-japanese-film-show-kanasando-2026-12",
       "name": "The Weekend Japanese Film Show: KANASANDO",
       "kind": "screening",
+      "cluster": "mid-valley",
       "area": "Mid Valley City, Kuala Lumpur",
       "venue": "GSC Mid Valley Megamall",
       "free": true,
@@ -170,6 +256,7 @@
       "id": "mirror-my-music-festival-2026",
       "name": "Mirror My Music Festival 2026",
       "kind": "festival",
+      "cluster": "bukit-bintang",
       "area": "Bukit Bintang City Centre, Kuala Lumpur",
       "venue": "LaLaport BBCC, Central Rooftop Garden Level 4 and WoW Plaza Ground Floor",
       "free": true,
@@ -204,6 +291,7 @@
       "id": "kl-car-free-morning",
       "name": "KL Car-Free Morning",
       "kind": "walk",
+      "cluster": "merdeka-jalan-raja",
       "area": "City Centre, Kuala Lumpur",
       "venue": "Dataran DBKL, Jalan Raja Laut",
       "free": true,
@@ -239,6 +327,7 @@
       "id": "big-bad-wolf-books-kl-2026",
       "name": "Big Bad Wolf Books KL 2026 (Pesta Buku Serigala Jahat)",
       "kind": "event",
+      "cluster": "bandar-sunway",
       "area": "Bandar Sunway, Petaling Jaya, Selangor",
       "venue": "Sunway Pyramid Convention Centre",
       "free": true,
@@ -273,6 +362,7 @@
       "id": "sun-bear-malaysia-2026",
       "name": "Sun Bear Malaysia 2026/2027",
       "kind": "walk",
+      "cluster": "merdeka-jalan-raja",
       "area": "City Centre, Kuala Lumpur",
       "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
       "free": true,
@@ -308,6 +398,7 @@
       "id": "galeri-petronas-first-glimpse-2026",
       "name": "Galeri PETRONAS: First Glimpse",
       "kind": "exhibition",
+      "cluster": "klcc",
       "area": "KLCC, Kuala Lumpur",
       "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
       "free": true,
@@ -340,6 +431,7 @@
       "id": "readiculous-book-club-2026-12-17",
       "name": "Readiculous Book Club",
       "kind": "event",
+      "cluster": "pj-ss25",
       "area": "SS25 Taman Bukit Emas, Petaling Jaya, Selangor",
       "venue": "Lot L3, 99C Jalan SS 25/2",
       "free": true,
@@ -374,6 +466,7 @@
       "id": "christmas-wonderland-central-market-2026",
       "name": "Christmas Wonderland at Central Market",
       "kind": "market",
+      "cluster": "chinatown-pasar-seni",
       "area": "Chinatown, Kuala Lumpur",
       "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
       "free": true,
