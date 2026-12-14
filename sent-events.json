@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-15",
+  "sent": [
+    {
+      "place_id": "people-textile-exhibition-2026",
+      "name": "People Textile (Kedai Kain People) Exhibition",
+      "venue": "People Textile, 13-15 Jalan Petaling",
+      "dates_sent": "2026-11-28 to 2026-12-31",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "jumanji-open-world-2026",
+      "name": "Jumanji: Open World - A Christmas Adventure",
+      "venue": "Pavilion Damansara Heights",
+      "dates_sent": "2026-11-18 to 2027-01-03",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "omocha-japanese-toys-today-kl-2026",
+      "name": "OMOCHA: Japanese Toys Today",
+      "venue": "GMBB, 2 Jalan Robertson",
+      "dates_sent": "2026-12-18 to 2027-01-10",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "public-market-christmas-mytown-2026",
+      "name": "Public Market: Christmas Edition at MyTOWNKL",
+      "venue": "MyTOWN Shopping Centre, MRT tunnel",
+      "dates_sent": "2026-12-18 to 2026-12-20",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "weekend-japanese-film-show-kanasando-2026-12",
+      "name": "The Weekend Japanese Film Show: KANASANDO",
+      "venue": "GSC Mid Valley Megamall",
+      "dates_sent": "2026-12-19",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "mirror-my-music-festival-2026",
+      "name": "Mirror My Music Festival 2026",
+      "venue": "LaLaport BBCC",
+      "dates_sent": "2026-12-19 to 2026-12-20",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "kl-car-free-morning",
+      "name": "KL Car-Free Morning",
+      "venue": "Dataran DBKL",
+      "dates_sent": "Every Sunday, 07:00-09:00 (the 20 Dec instance was sent)",
+      "sent_on": "2026-12-15"
+    },
+    {
+      "place_id": "big-bad-wolf-books-kl-2026",
+      "name": "Big Bad Wolf Books KL 2026",
+      "venue": "Sunway Pyramid Convention Centre",
+      "dates_sent": "2026-12-18 to 2026-12-27",
+      "sent_on": "2026-12-15"
+    }
+  ],
+  "do_not_repeat": [
+    {
+      "place_id": "kl-car-free-morning",
+      "reason": "Weekly fixture. Already known after 2026-12-15; only mention again for a special edition or a change of route or closure."
+    },
+    {
+      "place_id": "public-market-christmas-mytown-2026",
+      "reason": "The 25-27 Dec dates are the same edition, not a new one. Only resend if the organiser announces something different."
+    },
+    {
+      "place_id": "jumanji-open-world-2026",
+      "reason": "Runs to 3 Jan 2027. Already sent; do not resend as new."
+    },
+    {
+      "place_id": "omocha-japanese-toys-today-kl-2026",
+      "reason": "Runs to 10 Jan 2027. Already sent; do not resend as new."
+    }
+  ],
+  "considered_and_dropped": [
+    {
+      "name": "Sunday Activities For Little Makers, Muara Arts",
+      "reason": "Not free for him: children under 12 enter free but accompanying adults need a gallery ticket."
+    },
+    {
+      "name": "Little Life Moment Carnival, Central i-City Shah Alam",
+      "reason": "Family game stations are RM39 and general admission is not published, so free entry could not be confirmed."
+    },
+    {
+      "name": "JAMPj Xmas Market by Whisper Wonder, JAM PJ Section 13",
+      "reason": "Hours still unpublished by the organiser on 2026-12-15."
+    },
+    {
+      "name": "Comic Fiesta 2026, KLCC",
+      "reason": "Ticketed, not free."
+    }
+  ]
+}
