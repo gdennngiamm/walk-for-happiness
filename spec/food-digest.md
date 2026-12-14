@@ -11,6 +11,7 @@ Food places in KL or nearby Selangor that are cheap **for what they are**, with 
 - Exotic and unusual cuisines, the ones you cannot get on every street.
 - Undiscovered and new places, hawker stalls, food trucks, market stalls.
 - Deals that surface on TikTok before anywhere else.
+- **Food plus an activity, value for money.** His category, seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI: "you get a lot of value for your money, you get food and also gaming or like an activity". Board game cafes, gaming lounges, karaoke with food, bowling alleys with a kitchen, arcades that serve meals. For these the bar is value rather than raw cheapness: one spend buys both the food and the activity, and the record says what you get for the price and how long it fills. The rating bar still applies.
 
 The bar, all three required:
 
@@ -55,7 +56,8 @@ Cluster first, same as the other two digests: name the pocket by area or station
 
 - `cheap-food.json`: upsert by `id` with `cuisine`, `dish`, `price_now`, `comparator`, `rating`, `reviews`, `cluster`, `transit`, `source_url`, `discovered_via`, `last_verified`; append to `sent` and `considered_and_dropped`.
 - `digests/food-YYYY-MM-DD.md`: the digest as sent.
-- The shared Google Maps list "🚶 Walk for Happiness": the places worth going to. If it is unreachable, say so.
+- The **food** Maps list, a separate list from the walk list (a second task is creating it; its name goes in `cheap-food.json` under `maps_list` as soon as it is known). Every food place the digest sends becomes a pin there, plus any older record still marked `maps.in_list` false. Never put food finds into the walk list, and never create a second list of either kind.
+- The report says how many pins the run added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor.
 
