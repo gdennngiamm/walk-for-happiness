@@ -25,6 +25,16 @@ A social post can tell you that a thing exists and roughly when. It cannot confi
 
 Instagram and TikTok are often readable as public pages without a session. When a post needs a logged-in session, the run says so in its report rather than skipping the source without a word.
 
+## Standing categories
+
+He named free museums and galleries specifically (15 Dec 2026), so these are sweep categories, not accidents. Every run looks for all of them:
+
+- **Free museums and galleries** - permanent collections, previews, and free-admission exhibitions. Always worth a check even when nothing new is announced.
+- Markets, bazaars and pop-up stores.
+- Festivals, concerts and screenings.
+- Outdoor walks, trails and public art.
+- One-off weekend things that only get posted socially.
+
 ## `places.json`
 
 One record per verified place or event. Fields:
@@ -44,6 +54,7 @@ One record per verified place or event. Fields:
 | `transit` | `station`, `lines`, `walk_minutes`, `note`. Every entry has one. |
 | `source_url` | The organiser's own page: the page the facts were verified against. |
 | `discovered_via` | How the run found it: `google`, `tiktok`, `instagram`, `organiser`, `other`. |
+| `maps` | `in_list`, `list_name`, `added_on`. Whether the place is in the shared Google Maps list yet, so a run can catch up on anything missed. |
 | `last_verified` | The date the source was last loaded and the details confirmed. |
 | `first_sent` | The date it first went into a digest, or `null`. |
 | `tags` | Free-form, for filtering later. |
@@ -74,10 +85,20 @@ Area first, dates second. This is how he asked for it on 15 Dec 2026: "I like ho
 - A place that stands alone gets its own cluster line with its station rather than being forced into a cluster it does not belong to.
 - Group by cluster in `places.json` too: add the new cluster to `clusters` when a place does not fit an existing one.
 
+## The Google Maps list
+
+New places do not only live in digests. After a place clears the verification bar it also goes into the shared Google Maps list on his account, so the collection accumulates and can be opened on a phone.
+
+- `maps.in_list` says whether it is in yet; `maps.list_name` records which list; `maps.added_on` records the date.
+- A run adds every record still marked `false`, not just the ones it found that day, so anything missed gets caught up.
+- If the list is not there or cannot be reached, the run says so in its report. It never skips the step quietly.
+- The Maps list is a copy of the places here, never the other way round: `places.json` stays the record of what was verified.
+
 ## How a new run adds to this
 
 1. Find candidates by searching Google, TikTok and Instagram for the current month and year, plus the organiser pages already in `places.json`.
 2. Check `sent-events.json` and skip anything already sent, unless it is a genuinely new edition or a new date window.
 3. Verify each candidate against the organiser's own page. Then upsert by `id`: add the new record, or update `dates`, `hours`, `free_detail`, `source_url`, `discovered_via` and `last_verified` on an existing one.
 4. Write the digest, grouped by date, with transit and walking minutes on every entry.
-5. Append what went out to `sent-events.json`, save the digest text under `digests/`, and commit to `main`.
+5. Add every new place to the shared Google Maps list and set its `maps` fields.
+6. Append what went out to `sent-events.json`, save the digest text under `digests/`, and commit to `main`.
