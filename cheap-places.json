@@ -10,6 +10,7 @@
   "maps_list": {
     "name": "🚶 Walk for Happiness",
     "url": "https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8",
-    "note": "One shared list of everywhere worth going. Both digests append to it. Never create a second list."
+    "note": "One shared list of everywhere worth going. Both digests append to it. Never create a second list.",
+    "per_record": "Each place carries maps.in_list, maps.list_name and maps.added_on, same as the events dataset. This digest appends to the walk list, not the food list."
   }
 }
