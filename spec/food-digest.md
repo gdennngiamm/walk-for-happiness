@@ -38,7 +38,7 @@ The bar, all three required:
 
 Order matters. Do these in this order.
 
-1. **Closure status first.** Before rating, before price, before anything else: open the place's Google Maps listing and read `business_status`. A place marked permanently or temporarily closed is dropped however good the review was. Three of the best-fitting candidates in the first run were permanently closed, so this is the check that saves the most wasted work.
+1. **Closure status first, and only from Google Maps or the venue's own page.** Before rating, before price, before anything else: open the place's Google Maps listing and read `business_status`. A place marked permanently or temporarily closed is dropped however good the review was. Never take closure status from a blog, a directory or a listing aggregator: they keep dead venues trading for months, and he caught exactly that on 15 Dec 2026, when the ATO branch at Plaza Low Yat was permanently closed while aggregator listings still showed it open. Three of the best-fitting candidates in the first run were permanently closed, so this is the check that saves the most wasted work.
 2. **Rating and review count** from the same listing, on the day.
 3. **Price**, first choice: the venue's own menu, or its delivery listing on foodpanda or Grab, read today.
 4. **Price, dated second-best, allowed as a standing rule rather than a fallback.** When no current menu price exists, a price from a recent TikTok post, a review, or a photographed menu board is acceptable, but only when the record names the source and the date of that source. This is what keeps hawker stalls, night-market stalls and food trucks, the places he actually asked for, from being excluded for being unverifiable.
