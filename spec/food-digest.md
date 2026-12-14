@@ -30,15 +30,22 @@ The bar, all three required:
 
 ## 3. How it verifies
 
-- Rating and review count from the place's Google Maps listing, on the day.
-- Closure status from the same listing. A place marked permanently closed is dropped however good the review was.
-- Price from a current source: the venue's own menu, or its delivery listing. Google's crowd-reported price range ("RM 1–20 per person, reported by 12 people") is usable when no menu price exists, but it is labelled as crowd-reported, not as a menu price.
-- The comparator price from a second place of the same cuisine or the same dish, fetched in the same run.
-- `last_verified` on every record.
+Order matters. Do these in this order.
+
+1. **Closure status first.** Before rating, before price, before anything else: open the place's Google Maps listing and read `business_status`. A place marked permanently or temporarily closed is dropped however good the review was. Three of the best-fitting candidates in the first run were permanently closed, so this is the check that saves the most wasted work.
+2. **Rating and review count** from the same listing, on the day.
+3. **Price**, first choice: the venue's own menu, or its delivery listing on foodpanda or Grab, read today.
+4. **Price, dated second-best, allowed as a standing rule rather than a fallback.** When no current menu price exists, a price from a recent TikTok post, a review, or a photographed menu board is acceptable, but only when the record names the source and the date of that source. This is what keeps hawker stalls, night-market stalls and food trucks, the places he actually asked for, from being excluded for being unverifiable.
+5. **Say which is which.** Every entry in the digest says whether its price was confirmed today or is a dated price, and names the source when it is dated. Google's crowd-reported range ("RM 1–20 per person, reported by 12 people") is labelled as crowd-reported.
+6. **The comparator** price, from a second place of the same cuisine or the same dish, fetched in the same run. This requirement does not relax: it is what stops cheap drifting into cheap overall.
+7. `last_verified` on every record.
 
 ## 4. Dedupe and the record of what was sent
 
-Read `cheap-food.json` from the repo before searching. Skip anything in `sent`. Rejected candidates go into `considered_and_dropped` with the reason: rating below 4.3, closed, price not cheap for its kind, or price unverifiable.
+Read `cheap-food.json` from the repo before searching. Skip anything in `sent`.
+
+- Rejected candidates go into `considered_and_dropped` with the reason: rating below 4.3, closed, or price not cheap for its kind.
+- Candidates that clear the rating but lack a price go into `held`, not into `considered_and_dropped`. They are re-checked by the next run under the dated-price rule, and only dropped once a price is found and fails, or two runs fail to price them.
 
 ## 5. Format
 
