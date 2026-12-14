@@ -40,7 +40,12 @@
         "cheap-for-kind",
         "chinatown",
         "momo"
-      ]
+      ],
+      "maps": {
+        "in_list": false,
+        "list_name": "🍜 KL Cheap Eats",
+        "added_on": null
+      }
     }
   ],
   "sent": [],
@@ -101,5 +106,10 @@
       "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
     }
   ],
-  "price_rule": "Current menu or delivery price first; a dated price from a recent TikTok, review or photographed menu board is allowed when the record names the source and the date, and the digest says which prices are confirmed today and which are dated."
+  "price_rule": "Current menu or delivery price first; a dated price from a recent TikTok, review or photographed menu board is allowed when the record names the source and the date, and the digest says which prices are confirmed today and which are dated.",
+  "maps_list": {
+    "name": "🍜 KL Cheap Eats",
+    "url": "https://maps.app.goo.gl/px68MoPftirvRc1u9",
+    "note": "The food list, separate from the walk list. Food finds append here. Never create a second list of either kind."
+  }
 }
