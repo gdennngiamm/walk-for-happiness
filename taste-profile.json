@@ -91,5 +91,33 @@
       "maps_url": "https://www.google.com/maps/search/?api=1&query=Wisma+Kebudayaan+Soka+Gakkai+Malaysia+%28WKSGM%29&query_place_id=ChIJgU1IOjI2zDERtdkahHoWYKo",
       "why_it_fits": "Free cultural building with rotating exhibitions, a few minutes from Berjaya Times Square."
     }
+  ],
+  "value_category": {
+    "name": "Food plus an activity, value for money",
+    "seed_sent_by_him": "2026-12-15",
+    "his_words": "like this kind of thing where you get a lot of value for your money, you get food and also gaming or like an activity",
+    "what_it_means": "One spend covers both eating and doing something: board game cafes, gaming lounges, karaoke with food, bowling, arcades with a kitchen. The kind of place where an afternoon costs less than a meal elsewhere.",
+    "bar": [
+      "One spend buys both the food and the activity, not two separate bills.",
+      "Value is judged on what you get for the price: the food, the activity, and how long it fills. Record all three.",
+      "The rating bar from the food digest still applies: 4.3 or better on Google with a real review count.",
+      "Name the comparator: what the same money buys elsewhere, or what the activity alone would cost."
+    ]
+  },
+  "value_seeds": [
+    {
+      "name": "ATO Gaming Cafe & Event Hall TTDI",
+      "area": "Kampung Sungai Penchala / TTDI, Kuala Lumpur",
+      "kind": "gaming cafe and event hall",
+      "price_level": "RM20-40 per person (Google, 38 reporters)",
+      "rating": 4.4,
+      "reviews": 474,
+      "address": "Jalan Sungai Penchala, Kampung Sungai Penchala, 60000 Kuala Lumpur",
+      "place_id": "ChIJyS4kLtNIwLERzbrHJQIVAMc",
+      "maps_url": "https://www.google.com/maps/place/ATO+Gaming+Cafe+%26+Event+Hall+TTDI/@3.1592147,101.6162567,17z",
+      "value_hook": "RM20 minimum spend per person buys an hour of console gaming on any console (PS4, PS5, Nintendo Switch), plus a board game list, alongside the cafe food. Verified on the venue's own menu page, 15 Dec 2026.",
+      "source_url": "https://ato.com.my/atocafe-menu",
+      "why_it_fits": "He sent this himself as the example: eat, then play, on one bill, and the price of the meal is the price of the afternoon."
+    }
   ]
 }
