@@ -12,7 +12,7 @@ Food places in KL or nearby Selangor that are cheap **for what they are**, with 
 - Undiscovered and new places, hawker stalls, food trucks, market stalls.
 - Deals that surface on TikTok before anywhere else.
 - **Underrepresented cuisines.** The kitchens KL has only a handful of: Uyghur, Afghan, Sudanese, Ethiopian, Burmese, Georgian, Uzbek, Iranian, Nepali, Sri Lankan, Bangladeshi, West African, Levantine, Central Asian, Latin American beyond Mexican, and regional Chinese that is not Cantonese. A cuisine counts as underrepresented when KL has only a few places serving it, so the run keeps hunting new ones rather than settling into the same names it has already found. This sweep exists because he reacted to the Mero Nepal find with "find like these but for other cuisine please" (15 Dec 2026), so it is a standing category, not a lucky hit. Same bar as everything else: 4.3 or better, cheap for what it is against a named comparator, open, and worth the trip.
-- **Food plus an activity, value for money.** His category, seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI: "you get a lot of value for your money, you get food and also gaming or like an activity". Board game cafes, gaming lounges, karaoke with food, bowling alleys with a kitchen, arcades that serve meals. For these the bar is value rather than raw cheapness: one spend buys both the food and the activity, and the record says what you get for the price and how long it fills. The rating bar still applies.
+- **Food plus an activity, value for money.** His category, seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI: "you get a lot of value for your money, you get food and also gaming or like an activity", then narrowed the same night with "any more like this but not ps5 please". **Non-console first:** board game cafes, tabletop and card games, karaoke with food, bowling, darts, arcades with a kitchen, and anything else where one spend covers eating and doing. Consoles are one variant, not the default. The bar is value rather than raw cheapness: one spend buys both, and the record says what you get for the price and how long it fills. The rating bar still applies.
 
 The bar, all three required:
 
@@ -25,10 +25,14 @@ The bar, all three required:
 
 ## 2. Where it looks
 
-- TikTok, explicitly: public post pages for cheap-food and food-truck accounts (an RM10-a-meal KL account, market and food-truck posts). Its in-site search does not render for us, so go through search results and public post pages.
-- Google search and Google Maps, for the cuisine sweep and for ratings.
-- Delivery listings (foodpanda, Grab) for current menu prices, and the place's own menu page or socials where they exist.
+- **TikTok**, explicitly: public post pages for cheap-food and food-truck accounts (an RM10-a-meal KL account, market and food-truck posts). Its in-site search does not render for us, so go through search results and public post pages.
+- **KL Foodie and Eat Drink KL**: the two that tend to break new places first. Use them to find a place early, then verify it.
+- **Xiaohongshu**: surfaces cheap eats weeks before the English blogs do, and is the strongest signal for the exotic and undiscovered end. Best route into the underrepresented cuisines.
+- **Google Maps itself**, sorted by newest with a 4.3 filter: catches places nobody has written up yet, and gives the rating and closure status in the same view.
+- **foodpanda and Grab listings**: the current-price source when a place delivers.
+- Google search, for the cuisine sweep and for anything the above do not cover.
 - Hawker centres, food-truck parks and night markets, which rarely have their own site.
+- **Instagram stays a manual check**, not an automated one: its search does not load for us even signed in.
 
 ## 3. How it verifies
 
@@ -57,7 +61,7 @@ Cluster first, same as the other two digests: name the pocket by area or station
 
 - `cheap-food.json`: upsert by `id` with `cuisine`, `dish`, `price_now`, `comparator`, `rating`, `reviews`, `cluster`, `transit`, `source_url`, `discovered_via`, `last_verified`; append to `sent` and `considered_and_dropped`.
 - `digests/food-YYYY-MM-DD.md`: the digest as sent.
-- The **food** Maps list, a separate list from the walk list (a second task is creating it; its name goes in `cheap-food.json` under `maps_list` as soon as it is known). Every food place the digest sends becomes a pin there, plus any older record still marked `maps.in_list` false. Never put food finds into the walk list, and never create a second list of either kind.
+- The **food** Maps list, **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9), separate from the walk list. Every food place the digest sends becomes a pin there, plus any older record still marked `maps.in_list` false. Never put food finds into the walk list, and never create a second list of either kind.
 - The report says how many pins the run added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor.
