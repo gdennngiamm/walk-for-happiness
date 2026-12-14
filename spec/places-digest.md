@@ -7,7 +7,7 @@ Cadence: weekly, Tuesdays 09:00 Asia/Kuala_Lumpur, 60-minute window.
 
 Somewhere to be that costs little: malls worth wandering, free museums and galleries, cultural buildings, markets, parks with something happening, cheap places to sit and eat. In KL or nearby Selangor.
 
-Standing category: **food plus an activity, value for money**. Board game cafes, gaming lounges, karaoke with food, bowling, arcades with a kitchen, the kind of place where one spend covers eating and doing. Seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI (RM20 minimum spend per person buys an hour of console gaming alongside the food). The bar here is value rather than raw cheapness: what you get for the price, food plus activity, and how long it fills.
+Standing category: **food plus an activity, value for money**, leaning non-console: board game cafes, tabletop and card games, karaoke with food, bowling, darts, arcades with a kitchen, the kind of place where one spend covers eating and doing. Consoles are one variant, not the default. Seeded on 15 Dec 2026 with ATO Gaming Cafe in TTDI (RM20 minimum spend per person buys an hour of console gaming alongside the food). The bar here is value rather than raw cheapness: what you get for the price, food plus activity, and how long it fills.
 
 The bar:
 - **Cheap to be there.** Free entry, or the cheapest thing that gets you in the door named explicitly.
