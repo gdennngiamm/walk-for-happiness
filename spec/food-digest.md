@@ -97,7 +97,7 @@ Cluster first, same as the other two digests: name the pocket by area or station
 - `digests/food-YYYY-MM-DD.md`: the digest as sent.
 - The Maps pins, routed by kind across exactly three lists and never more:
   - **"🍜 KL Cheap Eats"** (https://maps.app.goo.gl/px68MoPftirvRc1u9) for plain food finds, a place you go to eat.
-  - **The games-and-food list** for every value-category find, both tiers. He asked for it in his own words on 15 Dec 2026: "save these as games + food list please". It is the other task's list; its exact name and link get filled in here the moment that task reports them, and until then a run puts value-category pins nowhere rather than guessing at the wrong list.
+  - **"🎮 Games + Food"** (https://maps.app.goo.gl/mgVeuGrhrQuR9xC38) for every value-category find, both tiers. He asked for it in his own words on 15 Dec 2026: "save these as games + food list please". Verified live on 15 Dec 2026 with 7 places on it, Double Crit among them.
   - **"🚶 Walk for Happiness"** (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8) never takes food finds.
   Every place a digest sends becomes a pin on its list, plus any older record still marked `maps.in_list` false. Never create a second list of any kind.
 - Only places that passed the gate in section 4 are pinned. The report says how many pins the run added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
