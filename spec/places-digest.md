@@ -39,7 +39,8 @@ Cluster first, dates second, same as the events digest: name the cluster by area
 
 - `cheap-places.json`: upsert by `id`, with `cluster`, price, transit and `last_verified`; append to `sent` and `considered_and_dropped`.
 - `digests/places-YYYY-MM-DD.md`: the digest as sent.
-- The shared Google Maps list "🚶 Walk for Happiness": new places, appended, never a second list. If it is unreachable, say so.
+- The shared Google Maps list "🚶 Walk for Happiness" (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8): every place the digest sends, added as a pin, plus any older record still marked `maps.in_list` false. Never create a second list.
+- The report says how many pins the run added, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor.
 
