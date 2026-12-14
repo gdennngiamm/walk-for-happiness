@@ -22,7 +22,10 @@
       "address": "27, Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
       "transit": {
         "station": "Pasar Seni",
-        "lines": ["MRT Kajang Line", "LRT Kelana Jaya Line"],
+        "lines": [
+          "MRT Kajang Line",
+          "LRT Kelana Jaya Line"
+        ],
         "walk_minutes": 4,
         "note": "On Jalan Tun H S Lee, a few minutes from the station and inside the Chinatown walk."
       },
@@ -31,7 +34,13 @@
       "discovered_via": "google",
       "last_verified": "2026-12-15",
       "first_sent": null,
-      "tags": ["exotic", "nepali", "cheap-for-kind", "chinatown", "momo"]
+      "tags": [
+        "exotic",
+        "nepali",
+        "cheap-for-kind",
+        "chinatown",
+        "momo"
+      ]
     }
   ],
   "sent": [],
@@ -64,22 +73,33 @@
     {
       "name": "Kabul Darbar, Ampang (Afghan)",
       "reason": "Rating 4.5, but the prices are standard to high for the cuisine: chicken koobideh RM24.90, lamb koobideh RM32.90, naan RM4.90 on its delivery menu. Not cheap for its kind."
-    },
+    }
+  ],
+  "held": [
     {
       "name": "Sudanese Corner, One South, Seri Kembangan",
-      "reason": "Rating 4.8 and genuinely exotic, but no menu price could be verified in the run. Held, not rejected: worth a second look with a price source."
+      "reason": "Rating 4.8 and genuinely exotic, but no menu price could be verified in the run. Held, not rejected: worth a second look with a price source.",
+      "status": "held",
+      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
     },
     {
       "name": "ZAYYAR Restoran (Burmese), Jalan Silang",
-      "reason": "Rating 4.3 clears the bar, but no price could be verified. Held."
+      "reason": "Rating 4.3 clears the bar, but no price could be verified. Held.",
+      "status": "held",
+      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
     },
     {
       "name": "Aung Nan Daw Restaurant (Burmese), Lebuh Pudu",
-      "reason": "Rating 4.4 clears the bar, but no price could be verified. Held."
+      "reason": "Rating 4.4 clears the bar, but no price could be verified. Held.",
+      "status": "held",
+      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
     },
     {
       "name": "Hadramawt Kitchen, Bangsar (Yemeni)",
-      "reason": "Rating 4.9 with 727 reviews, and the delivery menu has cheap entry points (plain lamb soup RM3, lentil soup RM14, Arabic salad RM14), but the main dishes were not priced in the run, so cheap-for-its-kind could not be shown. Held."
+      "reason": "Rating 4.9 with 727 reviews, and the delivery menu has cheap entry points (plain lamb soup RM3, lentil soup RM14, Arabic salad RM14), but the main dishes were not priced in the run, so cheap-for-its-kind could not be shown. Held.",
+      "status": "held",
+      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
     }
-  ]
+  ],
+  "price_rule": "Current menu or delivery price first; a dated price from a recent TikTok, review or photographed menu board is allowed when the record names the source and the date, and the digest says which prices are confirmed today and which are dated."
 }
