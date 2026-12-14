@@ -50,7 +50,8 @@ Cluster first, dates second.
 - `places.json`: upsert by `id`, with `cluster`, `maps` and `last_verified`. Add a cluster entry when a place fits no existing one.
 - `sent-events.json`: append what went out, and any rejected candidate.
 - `digests/YYYY-MM-DD.md`: the digest as sent.
-- The shared Google Maps list "🚶 Walk for Happiness": every place whose `maps.in_list` is false, not only the new ones. If the list is unreachable, say so in the report.
+- The shared Google Maps list "🚶 Walk for Happiness" (https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8): every place the digest sends, added as a pin, plus any older record still marked `maps.in_list` false. Never create a second list.
+- The report says how many pins the run added, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
 
 Commit straight to `main` through the GitHub file editor. The upload page renames a file that already exists, so do not use it for edits.
 
