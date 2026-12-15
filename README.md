@@ -147,7 +147,14 @@ The five questions, answered against `taste-profile.json` and written down on th
 
 Every verdict is recorded, pass and fail alike, with the reason and the date. Fails go into `considered_and_dropped` so a later run does not propose them again and he can see what was turned down if he disagrees.
 
-The report that ends a run is part of the run: what passed and went into which Maps list, and briefly what failed and why.
+The report that ends a run is not the digest. He asked on 15 Dec 2026 for less output: "don't output this often here, just quietly do the automation please". So a run writes the digest to `digests/` and pins what passed, and says nothing to him by default.
+
+Surface one short line, and only when one of these is true:
+- a place that clearly beats the per-hour yardstick in one of his usual pockets (Bukit Bintang, KL Sentral);
+- a correction to something already on a list, or already sent to him;
+- a closure that would send him somewhere dead.
+
+Everything else stays in the repo. If nothing meets that bar, report nothing at all. Never send the full digest text anywhere again unless he asks for it.
 
 ## The Google Maps list
 
@@ -159,11 +166,11 @@ New places do not only live in digests. After a place clears the verification ba
   - **"🎮 Games + Food"**: https://maps.app.goo.gl/mgVeuGrhrQuR9xC38. Every value-category find goes here, food first and activity first alike, not to Cheap Eats. He asked for it himself on 15 Dec 2026: "save these as games + food list please". Verified live on 15 Dec 2026 with 7 places on it, Double Crit among them.
 - Routing is by kind: an event or a place you go to be in goes to the walk list, a place you go to eat goes to Cheap Eats, a place where spending on food buys an activity (or the other way round) goes to the games-and-food list. A find never goes to two lists.
 - Every place a digest sends must end up as a pin, not just the new ones: a run also adds any older record still marked `maps.in_list` false.
-- Each run's report says how many pins it added to which list, names any place it could not place, and says so plainly if the Maps step failed. A digest is never sent with the Maps step quietly skipped.
+- The run records how many pins it added to which list, and names any place it could not place. A failed Maps step is written into the digest record and surfaced as a correction, never quietly skipped.
 
 - `maps.in_list` says whether it is in yet; `maps.list_name` records which list; `maps.added_on` records the date.
 - A run adds every record still marked `false`, not just the ones it found that day, so anything missed gets caught up.
-- If the list is not there or cannot be reached, the run says so in its report. It never skips the step quietly.
+- If a list is not there or cannot be reached, the run records it and surfaces it as a correction. It never skips the step quietly.
 - The Maps list is a copy of the places here, never the other way round: `places.json` stays the record of what was verified.
 
 ## How a new run adds to this
@@ -175,4 +182,4 @@ New places do not only live in digests. After a place clears the verification ba
 5. Write the digest, grouped by date, with transit and walking minutes on every entry.
 6. Add every place that passed to its Maps list and set its `maps` fields.
 7. Append what went out to `sent-events.json`, save the digest text under `digests/`, and commit to `main`.
-8. Report what passed, what failed and why.
+8. Stay quiet. Write the digest to `digests/` and the verdicts to the JSON, and say nothing to him unless something clears the bar in the Delivery section.
