@@ -49,7 +49,14 @@ The verdict is `pass` or `fail`, with the reason, recorded on the record itself:
 
 A candidate is not rescued by being interesting. A fail means no pin and no entry.
 
-The report is part of the run, not optional: what passed and went into which list, and briefly what failed and why.
+The report that ends a run is not the digest. He asked on 15 Dec 2026 for less output: "don't output this often here, just quietly do the automation please". So a run writes the digest to `digests/` and pins what passed, and says nothing to him by default.
+
+Surface one short line, and only when one of these is true:
+- a place that clearly beats the per-hour yardstick in one of his usual pockets (Bukit Bintang, KL Sentral);
+- a correction to something already on a list, or already sent to him;
+- a closure that would send him somewhere dead.
+
+Everything else stays in the repo. If nothing meets that bar, report nothing at all. Never send the full digest text anywhere again unless he asks for it.
 
 ## 5. Dedupe and the record of what was sent
 
