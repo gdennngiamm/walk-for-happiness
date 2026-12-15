@@ -1,563 +1,572 @@
 {
-  "schema_version": 1,
-  "updated": "2026-12-15",
-  "clusters": {
-    "chinatown-pasar-seni": {
-      "label": "Chinatown / Pasar Seni",
-      "station": "Pasar Seni",
-      "lines": [
-        "MRT Kajang Line",
-        "LRT Kelana Jaya Line"
-      ],
-      "walk_note": "People Textile is on Petaling Street and Central Market is 5 minutes away at the end of Jalan Hang Kasturi; the food streets sit between them."
-    },
-    "merdeka-jalan-raja": {
-      "label": "Merdeka / Jalan Raja",
-      "station": "Masjid Jamek",
-      "lines": [
-        "LRT Ampang Line",
-        "LRT Sri Petaling Line",
-        "LRT Kelana Jaya Line"
-      ],
-      "walk_note": "Dataran DBKL and Bangunan Sultan Abdul Samad are both on Jalan Raja, a few minutes apart on foot."
-    },
-    "bukit-bintang": {
-      "label": "Bukit Bintang / LaLaport",
-      "station": "Bukit Bintang or Hang Tuah",
-      "lines": [
-        "MRT Kajang Line",
-        "LRT Ampang Line",
-        "LRT Sri Petaling Line",
-        "KL Monorail"
-      ],
-      "walk_note": "GMBB is on Jalan Robertson and LaLaport BBCC is about 15 minutes on foot through the Bukit Bintang streets; Hang Tuah serves both."
-    },
-    "klcc": {
-      "label": "KLCC",
-      "station": "Persiaran KLCC",
-      "lines": [
-        "MRT Putrajaya Line"
-      ],
-      "walk_note": "Ombak KLCC sits at the edge of KLCC park, so the park loop is the walk."
-    },
-    "damansara-heights": {
-      "label": "Damansara Heights",
-      "station": "Pusat Bandar Damansara",
-      "lines": [
-        "MRT Kajang Line"
-      ],
-      "walk_note": "The mall is straight off the station link bridge; the activation is indoors on Level 2."
-    },
-    "cochrane-mytown": {
-      "label": "Cochrane / MyTOWN",
-      "station": "Cochrane",
-      "lines": [
-        "MRT Kajang Line"
-      ],
-      "walk_note": "The market is inside the station's underground linkway, so there is no walk at all."
-    },
-    "mid-valley": {
-      "label": "Mid Valley",
-      "station": "Abdullah Hukum",
-      "lines": [
-        "LRT Kelana Jaya Line",
-        "KTM Port Klang Line"
-      ],
-      "walk_note": "About 8 minutes of sheltered walking from the station through KL Eco City and The Gardens."
-    },
-    "bandar-sunway": {
-      "label": "Bandar Sunway",
-      "station": "Sunway Lagoon (BRT)",
-      "lines": [
-        "BRT Sunway Line"
-      ],
-      "walk_note": "The convention centre is at the far end of Sunway Pyramid; the canopy walkway from the BRT station keeps it covered."
-    },
-    "pj-ss25": {
-      "label": "PJ SS25 / Taman Bukit Emas",
-      "station": "Taman Bahagia",
-      "lines": [
-        "LRT Kelana Jaya Line"
-      ],
-      "walk_note": "A shoplot strip on Jalan SS 25/2; nothing else in this list is nearby."
-    }
+ "schema_version": 1,
+ "updated": "2026-12-15",
+ "clusters": {
+  "chinatown-pasar-seni": {
+   "label": "Chinatown / Pasar Seni",
+   "station": "Pasar Seni",
+   "lines": [
+    "MRT Kajang Line",
+    "LRT Kelana Jaya Line"
+   ],
+   "walk_note": "People Textile is on Petaling Street and Central Market is 5 minutes away at the end of Jalan Hang Kasturi; the food streets sit between them."
   },
-  "places": [
-    {
-      "id": "people-textile-exhibition-2026",
-      "name": "People Textile (Kedai Kain People) Exhibition",
-      "kind": "exhibition",
-      "cluster": "chinatown-pasar-seni",
-      "area": "Chinatown, Kuala Lumpur",
-      "venue": "People Textile, 13-15 Jalan Petaling",
-      "free": true,
-      "free_detail": "Free entry, no ticket and no booking.",
-      "dates": {
-        "start": "2026-11-28",
-        "end": "2026-12-31"
-      },
-      "hours": "Mon-Fri 10:00-16:00. Closed Saturday and Sunday.",
-      "transit": {
-        "station": "Pasar Seni",
-        "lines": [
-          "MRT Kajang Line",
-          "LRT Kelana Jaya Line"
-        ],
-        "walk_minutes": 5,
-        "note": "Walk into Petaling Street; the shop is on the street itself."
-      },
-      "source_url": "https://www.jfkl.org.my/events/people-textile-exhibition/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "heritage",
-        "textile",
-        "weekday-only",
-        "food-nearby",
-        "gallery"
-      ]
-    },
-    {
-      "id": "jumanji-open-world-2026",
-      "name": "Jumanji: Open World - A Christmas Adventure",
-      "kind": "event",
-      "cluster": "damansara-heights",
-      "area": "Damansara Heights, Kuala Lumpur",
-      "venue": "Pavilion Damansara Heights, Level 2 Concourse",
-      "free": true,
-      "free_detail": "Free entry to the activation, the Adventure Passport missions and the Explorer Train rides. Market stalls and merchandise are paid.",
-      "dates": {
-        "start": "2026-11-18",
-        "end": "2027-01-03"
-      },
-      "hours": "Daily during mall hours. Santa sessions 12:00-13:00 and 16:00-17:00 every Saturday and Sunday, and on 25 Dec.",
-      "transit": {
-        "station": "Pusat Bandar Damansara",
-        "lines": [
-          "MRT Kajang Line"
-        ],
-        "walk_minutes": 1,
-        "note": "Exit B, then the covered link bridge straight into the mall."
-      },
-      "source_url": "https://pavilion-dh.com/jumanji-open-world-a-christmas-adventure/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "christmas",
-        "market",
-        "family",
-        "indoor"
-      ]
-    },
-    {
-      "id": "omocha-japanese-toys-today-kl-2026",
-      "name": "OMOCHA: Japanese Toys Today",
-      "kind": "exhibition",
-      "cluster": "bukit-bintang",
-      "area": "Bukit Bintang, Kuala Lumpur",
-      "venue": "GMBB, 2 Jalan Robertson",
-      "free": true,
-      "free_detail": "Free admission, no booking.",
-      "dates": {
-        "start": "2026-12-18",
-        "end": "2027-01-10"
-      },
-      "hours": "Daily 11:00-20:00.",
-      "transit": {
-        "station": "Bukit Bintang",
-        "lines": [
-          "MRT Kajang Line"
-        ],
-        "walk_minutes": 10,
-        "note": "Also about 10 minutes from Hang Tuah monorail and Plaza Rakyat LRT."
-      },
-      "source_url": "https://www.jfkl.org.my/events/omocha-exhibition-kl/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "japan",
-        "design",
-        "indoor",
-        "free",
-        "gallery"
-      ]
-    },
-    {
-      "id": "public-market-christmas-mytown-2026",
-      "name": "Public Market: Christmas Edition at MyTOWNKL",
-      "kind": "market",
-      "cluster": "cochrane-mytown",
-      "area": "Cheras, Kuala Lumpur",
-      "venue": "MyTOWN Shopping Centre, MRT tunnel",
-      "free": true,
-      "free_detail": "Free entry; stalls and food are paid.",
-      "dates": {
-        "start": "2026-12-18",
-        "end": "2026-12-20",
-        "recurrence": "Friday to Sunday, also 25-27 Dec per the organiser's calendar"
-      },
-      "hours": "10:00-22:00 on market days.",
-      "transit": {
-        "station": "Cochrane",
-        "lines": [
-          "MRT Kajang Line"
-        ],
-        "walk_minutes": 3,
-        "note": "135m underground linkway from the station concourse into the mall; no street crossing."
-      },
-      "source_url": "https://ilovebazaar.com/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "market",
-        "makers",
-        "food",
-        "indoor",
-        "rain-safe"
-      ]
-    },
-    {
-      "id": "weekend-japanese-film-show-kanasando-2026-12",
-      "name": "The Weekend Japanese Film Show: KANASANDO",
-      "kind": "screening",
-      "cluster": "mid-valley",
-      "area": "Mid Valley City, Kuala Lumpur",
-      "venue": "GSC Mid Valley Megamall",
-      "free": true,
-      "free_detail": "Free admission, but booking is required (CloudJoi, opened 11 Dec 2026). Max 2 seats per booking. Walk-ins are accepted when there are no-shows.",
-      "dates": {
-        "start": "2026-12-19",
-        "end": "2026-12-19"
-      },
-      "hours": "Two screenings, 10:30 and 13:30. 88 minutes, Japanese with English subtitles. Registration counter opens 30 minutes before each show.",
-      "transit": {
-        "station": "Abdullah Hukum",
-        "lines": [
-          "LRT Kelana Jaya Line",
-          "KTM Port Klang Line"
-        ],
-        "walk_minutes": 8,
-        "note": "Sheltered walk through KL Eco City and The Gardens to Mid Valley."
-      },
-      "source_url": "https://www.jfkl.org.my/events/the-weekend-japanese-film-show-december-2026/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "film",
-        "japan",
-        "free-but-book",
-        "indoor"
-      ]
-    },
-    {
-      "id": "mirror-my-music-festival-2026",
-      "name": "Mirror My Music Festival 2026",
-      "kind": "festival",
-      "cluster": "bukit-bintang",
-      "area": "Bukit Bintang City Centre, Kuala Lumpur",
-      "venue": "LaLaport BBCC, Central Rooftop Garden Level 4 and WoW Plaza Ground Floor",
-      "free": true,
-      "free_detail": "Free entry both days; register on the festival site before you go.",
-      "dates": {
-        "start": "2026-12-19",
-        "end": "2026-12-20"
-      },
-      "hours": "15:00-21:30 both days; last set ends 21:25.",
-      "transit": {
-        "station": "Hang Tuah",
-        "lines": [
-          "LRT Ampang Line",
-          "LRT Sri Petaling Line",
-          "KL Monorail"
-        ],
-        "walk_minutes": 3,
-        "note": "The mall is a 3-minute walk from the station."
-      },
-      "source_url": "https://lalaportbbcc.com/events/mirror-my-music-festival-2026",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "music",
-        "free",
-        "rooftop",
-        "evening"
-      ]
-    },
-    {
-      "id": "kl-car-free-morning",
-      "name": "KL Car-Free Morning",
-      "kind": "walk",
-      "cluster": "merdeka-jalan-raja",
-      "area": "City Centre, Kuala Lumpur",
-      "venue": "Dataran DBKL, Jalan Raja Laut",
-      "free": true,
-      "free_detail": "Free, no registration, just turn up. 100 loan bicycles at the start, first come; helmets are not provided.",
-      "dates": {
-        "start": null,
-        "end": null,
-        "recurrence": "Every Sunday"
-      },
-      "hours": "07:00-09:00. Roads start closing around 06:30.",
-      "transit": {
-        "station": "Bandaraya",
-        "lines": [
-          "LRT Ampang Line",
-          "LRT Sri Petaling Line"
-        ],
-        "walk_minutes": 6,
-        "note": "Masjid Jamek is about 4 minutes on foot. 5km and 7km loops; the official page does not publish which loop runs on which Sunday, so the distance is a guess until you check their Facebook the night before."
-      },
-      "source_url": "https://kl.carfreemorning.my/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "walk",
-        "weekly-fixture",
-        "steps",
-        "early-morning",
-        "outdoor"
-      ]
-    },
-    {
-      "id": "big-bad-wolf-books-kl-2026",
-      "name": "Big Bad Wolf Books KL 2026 (Pesta Buku Serigala Jahat)",
-      "kind": "event",
-      "cluster": "bandar-sunway",
-      "area": "Bandar Sunway, Petaling Jaya, Selangor",
-      "venue": "Sunway Pyramid Convention Centre",
-      "free": true,
-      "free_detail": "Free entry; books from RM3.",
-      "dates": {
-        "start": "2026-12-18",
-        "end": "2026-12-27",
-        "note": "The KL event page and the press say 18-27 Dec; the global site says 18-28."
-      },
-      "hours": "10:00-02:00 daily.",
-      "transit": {
-        "station": "Sunway Lagoon (BRT)",
-        "lines": [
-          "BRT Sunway Line"
-        ],
-        "walk_minutes": 7,
-        "note": "Covered canopy walkway from the BRT station. From the Kelana Jaya line change to the BRT at USJ7; from KTM change at Setia Jaya."
-      },
-      "source_url": "https://my.bbwbooks.com/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "books",
-        "sale",
-        "selangor",
-        "indoor",
-        "steps"
-      ]
-    },
-    {
-      "id": "sun-bear-malaysia-2026",
-      "name": "Sun Bear Malaysia 2026/2027",
-      "kind": "walk",
-      "cluster": "merdeka-jalan-raja",
-      "area": "City Centre, Kuala Lumpur",
-      "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
-      "free": true,
-      "free_detail": "Free, no ticket and no booking. The organiser describes a public art trail: find a bear, scan its QR code, listen. Nothing is gated.",
-      "dates": {
-        "start": "2026-11-25",
-        "end": "2027-01-10"
-      },
-      "hours": "Outdoor trail around the building during the day; no closing time published by the organiser.",
-      "transit": {
-        "station": "Masjid Jamek",
-        "lines": [
-          "LRT Ampang Line",
-          "LRT Sri Petaling Line",
-          "LRT Kelana Jaya Line"
-        ],
-        "walk_minutes": 5,
-        "note": "A few minutes on foot along Jalan Raja. Sits inside the KL Car-Free Morning route on Sundays."
-      },
-      "source_url": "https://sunbearmalaysia.lailaiart.com/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "public-art",
-        "walk",
-        "free",
-        "city-centre",
-        "sunday"
-      ]
-    },
-    {
-      "id": "galeri-petronas-first-glimpse-2026",
-      "name": "Galeri PETRONAS: First Glimpse",
-      "kind": "exhibition",
-      "cluster": "klcc",
-      "area": "KLCC, Kuala Lumpur",
-      "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
-      "free": true,
-      "free_detail": "Free admission, walk-in, no booking and no slot reservation (the gallery's own FAQ).",
-      "dates": {
-        "start": "2026-08-28",
-        "end": "2027-03-31"
-      },
-      "hours": "Tue-Fri 10:00-18:00, Sat-Sun 10:00-18:30, closed Mondays (gallery site). The mall's own listing says daily 10:00-22:00; the gallery's hours are the ones to trust.",
-      "transit": {
-        "station": "Persiaran KLCC",
-        "lines": [
-          "MRT Putrajaya Line"
-        ],
-        "walk_minutes": 2,
-        "note": "About 70m from the station, with a direct connection; KLCC park loop is next door for steps."
-      },
-      "source_url": "https://www.galeripetronas.com/first-glimpse",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "art",
-        "indoor",
-        "free",
-        "closed-mondays",
-        "gallery"
-      ]
-    },
-    {
-      "id": "readiculous-book-club-2026-12-17",
-      "name": "Readiculous Book Club",
-      "kind": "event",
-      "cluster": "pj-ss25",
-      "area": "SS25 Taman Bukit Emas, Petaling Jaya, Selangor",
-      "venue": "Lot L3, 99C Jalan SS 25/2",
-      "free": true,
-      "free_detail": "RM0.00 ticket; a seat still has to be booked on CloudJoi.",
-      "dates": {
-        "start": "2026-12-17",
-        "end": "2026-12-17",
-        "recurrence": "monthly"
-      },
-      "hours": "20:00-22:00, 120 minutes, doors 15 minutes before. 18 and over.",
-      "transit": {
-        "station": "Taman Bahagia",
-        "lines": [
-          "LRT Kelana Jaya Line"
-        ],
-        "walk_minutes": null,
-        "note": "Taman Bahagia serves SS25; the venue is a shoplot on Jalan SS 25/2. Walking minutes not published, so check before you set off."
-      },
-      "source_url": "https://www.cloudjoi.com/shows/8002-readiculous-book-club",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "books",
-        "social",
-        "free",
-        "evening",
-        "selangor"
-      ]
-    },
-    {
-      "id": "christmas-wonderland-central-market-2026",
-      "name": "Christmas Wonderland at Central Market",
-      "kind": "market",
-      "cluster": "chinatown-pasar-seni",
-      "area": "Chinatown, Kuala Lumpur",
-      "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
-      "free": true,
-      "free_detail": "No admission is listed by the organiser and it runs inside Central Market, which has no entry charge. Stalls are the spend.",
-      "dates": {
-        "start": "2026-12-18",
-        "end": "2026-12-21"
-      },
-      "hours": "10:00-22:00 daily. Organised by Dream Douche.",
-      "transit": {
-        "station": "Pasar Seni",
-        "lines": [
-          "MRT Kajang Line",
-          "LRT Kelana Jaya Line"
-        ],
-        "walk_minutes": 5,
-        "note": "A few minutes into Jalan Hang Kasturi; pairs with the People Textile show on Petaling Street on a weekday."
-      },
-      "source_url": "https://centralmarket.com.my/christmas-wonderland/",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": "2026-12-15",
-      "maps": {
-        "in_list": false,
-        "list_name": "🚶 Walk for Happiness",
-        "added_on": null
-      },
-      "tags": [
-        "christmas",
-        "market",
-        "chinatown",
-        "food-nearby"
-      ]
-    }
-  ]
+  "merdeka-jalan-raja": {
+   "label": "Merdeka / Jalan Raja",
+   "station": "Masjid Jamek",
+   "lines": [
+    "LRT Ampang Line",
+    "LRT Sri Petaling Line",
+    "LRT Kelana Jaya Line"
+   ],
+   "walk_note": "Dataran DBKL and Bangunan Sultan Abdul Samad are both on Jalan Raja, a few minutes apart on foot."
+  },
+  "bukit-bintang": {
+   "label": "Bukit Bintang / LaLaport",
+   "station": "Bukit Bintang or Hang Tuah",
+   "lines": [
+    "MRT Kajang Line",
+    "LRT Ampang Line",
+    "LRT Sri Petaling Line",
+    "KL Monorail"
+   ],
+   "walk_note": "GMBB is on Jalan Robertson and LaLaport BBCC is about 15 minutes on foot through the Bukit Bintang streets; Hang Tuah serves both."
+  },
+  "klcc": {
+   "label": "KLCC",
+   "station": "Persiaran KLCC",
+   "lines": [
+    "MRT Putrajaya Line"
+   ],
+   "walk_note": "Ombak KLCC sits at the edge of KLCC park, so the park loop is the walk."
+  },
+  "damansara-heights": {
+   "label": "Damansara Heights",
+   "station": "Pusat Bandar Damansara",
+   "lines": [
+    "MRT Kajang Line"
+   ],
+   "walk_note": "The mall is straight off the station link bridge; the activation is indoors on Level 2."
+  },
+  "cochrane-mytown": {
+   "label": "Cochrane / MyTOWN",
+   "station": "Cochrane",
+   "lines": [
+    "MRT Kajang Line"
+   ],
+   "walk_note": "The market is inside the station's underground linkway, so there is no walk at all."
+  },
+  "mid-valley": {
+   "label": "Mid Valley",
+   "station": "Abdullah Hukum",
+   "lines": [
+    "LRT Kelana Jaya Line",
+    "KTM Port Klang Line"
+   ],
+   "walk_note": "About 8 minutes of sheltered walking from the station through KL Eco City and The Gardens."
+  },
+  "bandar-sunway": {
+   "label": "Bandar Sunway",
+   "station": "Sunway Lagoon (BRT)",
+   "lines": [
+    "BRT Sunway Line"
+   ],
+   "walk_note": "The convention centre is at the far end of Sunway Pyramid; the canopy walkway from the BRT station keeps it covered."
+  },
+  "pj-ss25": {
+   "label": "PJ SS25 / Taman Bukit Emas",
+   "station": "Taman Bahagia",
+   "lines": [
+    "LRT Kelana Jaya Line"
+   ],
+   "walk_note": "A shoplot strip on Jalan SS 25/2; nothing else in this list is nearby."
+  }
+ },
+ "places": [
+  {
+   "id": "people-textile-exhibition-2026",
+   "name": "People Textile (Kedai Kain People) Exhibition",
+   "kind": "exhibition",
+   "cluster": "chinatown-pasar-seni",
+   "area": "Chinatown, Kuala Lumpur",
+   "venue": "People Textile, 13-15 Jalan Petaling",
+   "free": true,
+   "free_detail": "Free entry, no ticket and no booking.",
+   "dates": {
+    "start": "2026-11-28",
+    "end": "2026-12-31"
+   },
+   "hours": "Mon-Fri 10:00-16:00. Closed Saturday and Sunday.",
+   "transit": {
+    "station": "Pasar Seni",
+    "lines": [
+     "MRT Kajang Line",
+     "LRT Kelana Jaya Line"
+    ],
+    "walk_minutes": 5,
+    "note": "Walk into Petaling Street; the shop is on the street itself."
+   },
+   "source_url": "https://www.jfkl.org.my/events/people-textile-exhibition/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "heritage",
+    "textile",
+    "weekday-only",
+    "food-nearby",
+    "gallery"
+   ]
+  },
+  {
+   "id": "jumanji-open-world-2026",
+   "name": "Jumanji: Open World - A Christmas Adventure",
+   "kind": "event",
+   "cluster": "damansara-heights",
+   "area": "Damansara Heights, Kuala Lumpur",
+   "venue": "Pavilion Damansara Heights, Level 2 Concourse",
+   "free": true,
+   "free_detail": "Free entry to the activation, the Adventure Passport missions and the Explorer Train rides. Market stalls and merchandise are paid.",
+   "dates": {
+    "start": "2026-11-18",
+    "end": "2027-01-03"
+   },
+   "hours": "Daily during mall hours. Santa sessions 12:00-13:00 and 16:00-17:00 every Saturday and Sunday, and on 25 Dec.",
+   "transit": {
+    "station": "Pusat Bandar Damansara",
+    "lines": [
+     "MRT Kajang Line"
+    ],
+    "walk_minutes": 1,
+    "note": "Exit B, then the covered link bridge straight into the mall."
+   },
+   "source_url": "https://pavilion-dh.com/jumanji-open-world-a-christmas-adventure/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "christmas",
+    "market",
+    "family",
+    "indoor"
+   ]
+  },
+  {
+   "id": "omocha-japanese-toys-today-kl-2026",
+   "name": "OMOCHA: Japanese Toys Today",
+   "kind": "exhibition",
+   "cluster": "bukit-bintang",
+   "area": "Bukit Bintang, Kuala Lumpur",
+   "venue": "GMBB, 2 Jalan Robertson",
+   "free": true,
+   "free_detail": "Free admission, no booking.",
+   "dates": {
+    "start": "2026-12-18",
+    "end": "2027-01-10"
+   },
+   "hours": "Daily 11:00-20:00.",
+   "transit": {
+    "station": "Bukit Bintang",
+    "lines": [
+     "MRT Kajang Line"
+    ],
+    "walk_minutes": 10,
+    "note": "Also about 10 minutes from Hang Tuah monorail and Plaza Rakyat LRT."
+   },
+   "source_url": "https://www.jfkl.org.my/events/omocha-exhibition-kl/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "japan",
+    "design",
+    "indoor",
+    "free",
+    "gallery"
+   ]
+  },
+  {
+   "id": "public-market-christmas-mytown-2026",
+   "name": "Public Market: Christmas Edition at MyTOWNKL",
+   "kind": "market",
+   "cluster": "cochrane-mytown",
+   "area": "Cheras, Kuala Lumpur",
+   "venue": "MyTOWN Shopping Centre, MRT tunnel",
+   "free": true,
+   "free_detail": "Free entry; stalls and food are paid.",
+   "dates": {
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "recurrence": "Friday to Sunday, also 25-27 Dec per the organiser's calendar"
+   },
+   "hours": "10:00-22:00 on market days.",
+   "transit": {
+    "station": "Cochrane",
+    "lines": [
+     "MRT Kajang Line"
+    ],
+    "walk_minutes": 3,
+    "note": "135m underground linkway from the station concourse into the mall; no street crossing."
+   },
+   "source_url": "https://ilovebazaar.com/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "market",
+    "makers",
+    "food",
+    "indoor",
+    "rain-safe"
+   ]
+  },
+  {
+   "id": "weekend-japanese-film-show-kanasando-2026-12",
+   "name": "The Weekend Japanese Film Show: KANASANDO",
+   "kind": "screening",
+   "cluster": "mid-valley",
+   "area": "Mid Valley City, Kuala Lumpur",
+   "venue": "GSC Mid Valley Megamall",
+   "free": true,
+   "free_detail": "Free admission, but booking is required (CloudJoi, opened 11 Dec 2026). Max 2 seats per booking. Walk-ins are accepted when there are no-shows.",
+   "dates": {
+    "start": "2026-12-19",
+    "end": "2026-12-19"
+   },
+   "hours": "Two screenings, 10:30 and 13:30. 88 minutes, Japanese with English subtitles. Registration counter opens 30 minutes before each show.",
+   "transit": {
+    "station": "Abdullah Hukum",
+    "lines": [
+     "LRT Kelana Jaya Line",
+     "KTM Port Klang Line"
+    ],
+    "walk_minutes": 8,
+    "note": "Sheltered walk through KL Eco City and The Gardens to Mid Valley."
+   },
+   "source_url": "https://www.jfkl.org.my/events/the-weekend-japanese-film-show-december-2026/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "film",
+    "japan",
+    "free-but-book",
+    "indoor"
+   ]
+  },
+  {
+   "id": "mirror-my-music-festival-2026",
+   "name": "Mirror My Music Festival 2026",
+   "kind": "festival",
+   "cluster": "bukit-bintang",
+   "area": "Bukit Bintang City Centre, Kuala Lumpur",
+   "venue": "LaLaport BBCC, Central Rooftop Garden Level 4 and WoW Plaza Ground Floor",
+   "free": true,
+   "free_detail": "Free entry both days; register on the festival site before you go.",
+   "dates": {
+    "start": "2026-12-19",
+    "end": "2026-12-20"
+   },
+   "hours": "15:00-21:30 both days; last set ends 21:25.",
+   "transit": {
+    "station": "Hang Tuah",
+    "lines": [
+     "LRT Ampang Line",
+     "LRT Sri Petaling Line",
+     "KL Monorail"
+    ],
+    "walk_minutes": 3,
+    "note": "The mall is a 3-minute walk from the station."
+   },
+   "source_url": "https://lalaportbbcc.com/events/mirror-my-music-festival-2026",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "music",
+    "free",
+    "rooftop",
+    "evening"
+   ]
+  },
+  {
+   "id": "kl-car-free-morning",
+   "name": "KL Car-Free Morning",
+   "kind": "walk",
+   "cluster": "merdeka-jalan-raja",
+   "area": "City Centre, Kuala Lumpur",
+   "venue": "Dataran DBKL, Jalan Raja Laut",
+   "free": true,
+   "free_detail": "Free, no registration, just turn up. 100 loan bicycles at the start, first come; helmets are not provided.",
+   "dates": {
+    "start": null,
+    "end": null,
+    "recurrence": "Every Sunday"
+   },
+   "hours": "07:00-09:00. Roads start closing around 06:30.",
+   "transit": {
+    "station": "Bandaraya",
+    "lines": [
+     "LRT Ampang Line",
+     "LRT Sri Petaling Line"
+    ],
+    "walk_minutes": 6,
+    "note": "Masjid Jamek is about 4 minutes on foot. 5km and 7km loops; the official page does not publish which loop runs on which Sunday, so the distance is a guess until you check their Facebook the night before."
+   },
+   "source_url": "https://kl.carfreemorning.my/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "walk",
+    "weekly-fixture",
+    "steps",
+    "early-morning",
+    "outdoor"
+   ]
+  },
+  {
+   "id": "big-bad-wolf-books-kl-2026",
+   "name": "Big Bad Wolf Books KL 2026 (Pesta Buku Serigala Jahat)",
+   "kind": "event",
+   "cluster": "bandar-sunway",
+   "area": "Bandar Sunway, Petaling Jaya, Selangor",
+   "venue": "Sunway Pyramid Convention Centre",
+   "free": true,
+   "free_detail": "Free entry; books from RM3.",
+   "dates": {
+    "start": "2026-12-18",
+    "end": "2026-12-27",
+    "note": "The KL event page and the press say 18-27 Dec; the global site says 18-28."
+   },
+   "hours": "10:00-02:00 daily.",
+   "transit": {
+    "station": "Sunway Lagoon (BRT)",
+    "lines": [
+     "BRT Sunway Line"
+    ],
+    "walk_minutes": 7,
+    "note": "Covered canopy walkway from the BRT station. From the Kelana Jaya line change to the BRT at USJ7; from KTM change at Setia Jaya."
+   },
+   "source_url": "https://my.bbwbooks.com/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "books",
+    "sale",
+    "selangor",
+    "indoor",
+    "steps"
+   ]
+  },
+  {
+   "id": "sun-bear-malaysia-2026",
+   "name": "Sun Bear Malaysia 2026/2027",
+   "kind": "walk",
+   "cluster": "merdeka-jalan-raja",
+   "area": "City Centre, Kuala Lumpur",
+   "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
+   "free": true,
+   "free_detail": "Free, no ticket and no booking. The organiser describes a public art trail: find a bear, scan its QR code, listen. Nothing is gated.",
+   "dates": {
+    "start": "2026-11-25",
+    "end": "2027-01-10"
+   },
+   "hours": "Outdoor trail around the building during the day; no closing time published by the organiser.",
+   "transit": {
+    "station": "Masjid Jamek",
+    "lines": [
+     "LRT Ampang Line",
+     "LRT Sri Petaling Line",
+     "LRT Kelana Jaya Line"
+    ],
+    "walk_minutes": 5,
+    "note": "A few minutes on foot along Jalan Raja. Sits inside the KL Car-Free Morning route on Sundays."
+   },
+   "source_url": "https://sunbearmalaysia.lailaiart.com/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "public-art",
+    "walk",
+    "free",
+    "city-centre",
+    "sunday"
+   ]
+  },
+  {
+   "id": "galeri-petronas-first-glimpse-2026",
+   "name": "Galeri PETRONAS: First Glimpse",
+   "kind": "exhibition",
+   "cluster": "klcc",
+   "area": "KLCC, Kuala Lumpur",
+   "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
+   "free": true,
+   "free_detail": "Free admission, walk-in, no booking and no slot reservation (the gallery's own FAQ).",
+   "dates": {
+    "start": "2026-08-28",
+    "end": "2027-03-31"
+   },
+   "hours": "Tue-Fri 10:00-18:00, Sat-Sun 10:00-18:30, closed Mondays (gallery site). The mall's own listing says daily 10:00-22:00; the gallery's hours are the ones to trust.",
+   "transit": {
+    "station": "Persiaran KLCC",
+    "lines": [
+     "MRT Putrajaya Line"
+    ],
+    "walk_minutes": 2,
+    "note": "About 70m from the station, with a direct connection; KLCC park loop is next door for steps."
+   },
+   "source_url": "https://www.galeripetronas.com/first-glimpse",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": true,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": "2026-12-15"
+   },
+   "tags": [
+    "art",
+    "indoor",
+    "free",
+    "closed-mondays",
+    "gallery"
+   ],
+   "rating": 3.4,
+   "reviews": 10,
+   "self_eval": {
+    "verdict": "pass",
+    "reason": "Free, walk-in, two minutes from Persiaran KLCC MRT, and the exhibition runs to 31 March 2027, so it earns its place on what it is. The 3.4 comes from 10 reviews on an unclaimed listing two weeks old, which says more about the sample than the gallery.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-15"
+   },
+   "closure_note": "Checked 2026-12-15: this listing at 20 Persiaran KLCC (Ombak KLCC) is open, 10:00-18:00 Tue-Fri, 10:00-18:30 Sat-Sun, closed Mondays. The OLD Galeri PETRONAS at Suria KLCC is marked permanently closed on Google Maps (4.3 from 274 reviews), so a search for \"Galeri PETRONAS\" can land on a dead listing. Send people to Ombak KLCC. The gallery's own site now describes seven new spaces opening in 2027."
+  },
+  {
+   "id": "readiculous-book-club-2026-12-17",
+   "name": "Readiculous Book Club",
+   "kind": "event",
+   "cluster": "pj-ss25",
+   "area": "SS25 Taman Bukit Emas, Petaling Jaya, Selangor",
+   "venue": "Lot L3, 99C Jalan SS 25/2",
+   "free": true,
+   "free_detail": "RM0.00 ticket; a seat still has to be booked on CloudJoi.",
+   "dates": {
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "recurrence": "monthly"
+   },
+   "hours": "20:00-22:00, 120 minutes, doors 15 minutes before. 18 and over.",
+   "transit": {
+    "station": "Taman Bahagia",
+    "lines": [
+     "LRT Kelana Jaya Line"
+    ],
+    "walk_minutes": null,
+    "note": "Taman Bahagia serves SS25; the venue is a shoplot on Jalan SS 25/2. Walking minutes not published, so check before you set off."
+   },
+   "source_url": "https://www.cloudjoi.com/shows/8002-readiculous-book-club",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "books",
+    "social",
+    "free",
+    "evening",
+    "selangor"
+   ]
+  },
+  {
+   "id": "christmas-wonderland-central-market-2026",
+   "name": "Christmas Wonderland at Central Market",
+   "kind": "market",
+   "cluster": "chinatown-pasar-seni",
+   "area": "Chinatown, Kuala Lumpur",
+   "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
+   "free": true,
+   "free_detail": "No admission is listed by the organiser and it runs inside Central Market, which has no entry charge. Stalls are the spend.",
+   "dates": {
+    "start": "2026-12-18",
+    "end": "2026-12-21"
+   },
+   "hours": "10:00-22:00 daily. Organised by Dream Douche.",
+   "transit": {
+    "station": "Pasar Seni",
+    "lines": [
+     "MRT Kajang Line",
+     "LRT Kelana Jaya Line"
+    ],
+    "walk_minutes": 5,
+    "note": "A few minutes into Jalan Hang Kasturi; pairs with the People Textile show on Petaling Street on a weekday."
+   },
+   "source_url": "https://centralmarket.com.my/christmas-wonderland/",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15",
+   "maps": {
+    "in_list": false,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": null
+   },
+   "tags": [
+    "christmas",
+    "market",
+    "chinatown",
+    "food-nearby"
+   ]
+  }
+ ]
 }
