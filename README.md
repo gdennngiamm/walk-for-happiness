@@ -143,6 +143,8 @@ The five questions, answered against `taste-profile.json` and written down on th
 4. Would he be glad he went? One line, in his terms. If it cannot be said in one line, it is not ready.
 5. Is there a reason he would not? Crowds, a queue that makes the trip not worth it, a part of town he does not go to, a place that only works with a group, food he does not eat. A real reason either fails the candidate or travels with it as a caveat in its own line.
 
+**Per-hour pricing decides, not the label.** Anything where you pay for the activity, food discounted or not, is converted to a price per hour for a realistic visit, about two hours, and held against Double Crit's own rates: PC RM6, Switch 2 RM10, PS5 RM15 an hour. Over RM15 an hour it fails unless the entry names exactly what the extra money buys. Being labelled activity first is not a price check; the sum is. This came from a digest that went out on 15 Dec 2026 with an activity-first place at RM35 for about two hours, roughly RM17 an hour, labelled right and priced badly.
+
 Every verdict is recorded, pass and fail alike, with the reason and the date. Fails go into `considered_and_dropped` so a later run does not propose them again and he can see what was turned down if he disagrees.
 
 The report that ends a run is part of the run: what passed and went into which Maps list, and briefly what failed and why.
