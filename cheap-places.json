@@ -27,18 +27,25 @@
    "source_url": "https://carouselandco.com/ticketing/",
    "discovered_via": "other",
    "self_eval": {
-    "verdict": "pass",
-    "reason": "The cheapest version is RM35 for two hours of games with popcorn, which undercuts an escape room on time per ringgit, and it sits in the pocket he already walks. The catch travels with it: the ticket is the cost, food is 10% off rather than included.",
+    "verdict": "hold",
+    "reason": "Activity first at RM35 for the unlimited-play window. A realistic two-hour visit is about RM17.50 an hour against the Double Crit band of RM6-15, and the food is 10% off rather than included. Held off the Games + Food list pending his answer; the escape-room comparison I used first was the wrong yardstick because it prices a different thing.",
     "mould": "in_mould",
     "checked_on": "2026-12-15"
    },
    "maps": {
-    "in_list": true,
+    "in_list": false,
     "list_name": "🎮 Games + Food",
-    "added_on": "2026-12-15"
+    "added_on": null,
+    "note": "Pinned on 15 Dec 2026 then removed the same morning: he pushed back on the price."
    },
    "last_verified": "2026-12-15",
-   "first_sent": "2026-12-15"
+   "first_sent": "2026-12-15",
+   "per_hour": {
+    "window": "RM35 buys unlimited play 12pm-5pm Tue-Thu, last entry 3.30pm",
+    "two_hour_visit": 17.5,
+    "five_hour_visit": 7.0,
+    "yardstick": "Double Crit PC RM6, Switch 2 RM10, PS5 RM15 an hour"
+   }
   },
   {
    "id": "ani-honbu-sungei-wang",
@@ -196,8 +203,9 @@
  "maps_run": {
   "date": "2026-12-15",
   "pins_added": 3,
-  "games_and_food_places_after": 9,
+  "pins_removed": 1,
+  "games_and_food_places_after": 8,
   "walk_places_after": 10,
-  "note": "Verified by opening both share links after pinning."
+  "note": "Carousel & Co removed from Games + Food after he called the price too high."
  }
 }
