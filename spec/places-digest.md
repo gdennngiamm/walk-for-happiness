@@ -45,6 +45,8 @@ Judge every candidate against `taste-profile.json`, in his terms rather than the
 
 The verdict is `pass` or `fail`, with the reason, recorded on the record itself: `self_eval.verdict`, `self_eval.reason`, `self_eval.mould` (`in_mould` or `off_pattern`), `self_eval.checked_on`. A failed candidate goes to `considered_and_dropped` with the same fields, so a later run does not propose it again and he can see what was turned down if he disagrees.
 
+**Per-hour pricing, and it decides, not the label.** Every candidate where you pay for the activity, food discounted or not, is converted to a price per hour for a realistic visit (about two hours, not the longest session the venue allows) and held against Double Crit's own rates: PC RM6, Switch 2 RM10, PS5 RM15 an hour. Over RM15 an hour it fails, unless the entry names exactly what the extra money buys and it is the thing he asked for. A tier label never substitutes for this sum: activity first does not excuse RM17 an hour, and food first does not make a RM40 ticket cheap. This rule exists because a digest went out on 15 Dec 2026 with an activity-first place at RM35 for about two hours, roughly RM17 an hour, labelled correctly and priced badly.
+
 A candidate is not rescued by being interesting. A fail means no pin and no entry.
 
 The report is part of the run, not optional: what passed and went into which list, and briefly what failed and why.
