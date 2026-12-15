@@ -1,16 +1,202 @@
 {
-  "schema_version": 1,
-  "updated": "2026-12-15",
-  "note": "Cheap places to eat and hang out in KL and nearby Selangor, found by the places digest. Verified against the place's own page or its Google Maps listing, with the price recorded as the cheapest thing that gets you in the door. The five seeds live in taste-profile.json and are not re-suggested.",
-  "places": [],
-  "clusters": {},
-  "sent": [],
-  "do_not_repeat": [],
-  "considered_and_dropped": [],
-  "maps_list": {
-    "name": "🚶 Walk for Happiness",
-    "url": "https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8",
-    "note": "One shared list of everywhere worth going. Both digests append to it. Never create a second list.",
-    "per_record": "Each place carries maps.in_list, maps.list_name and maps.added_on, same as the events dataset. This digest appends to the walk list, not the food list."
+ "schema_version": 1,
+ "updated": "2026-12-15",
+ "note": "Cheap places to eat and hang out in KL and nearby Selangor, found by the places digest. Verified against the place's own page or its Google Maps listing, with the price recorded as the cheapest thing that gets you in the door. The five seeds live in taste-profile.json and are not re-suggested.",
+ "places": [
+  {
+   "id": "carousel-and-co",
+   "name": "Carousel & Co",
+   "cluster": "bukit-bintang-klcc",
+   "area": "Avenue K, Jalan Ampang, Kuala Lumpur",
+   "venue": "Rooftop, Level 4, Units L4-2 & L4-6, Avenue K, 156 Jalan Ampang, 50450 Kuala Lumpur",
+   "kind": "carnival games bar and restaurant",
+   "value_tier": "activity_first",
+   "price_now": "RM35 per person unlimited play Tue-Thu 12pm-5pm; Play & Sip RM85; All In RM115; free popcorn and 10% off food for players; typical spend RM20-100 a head",
+   "comparator": "an escape room charges RM35-45 per person for one hour with no food; here RM35 buys a two-hour unlimited session plus popcorn",
+   "rating": 4.8,
+   "reviews": 619,
+   "hours": "12pm-10pm daily",
+   "transit": {
+    "station": "KLCC LRT (KJ10)",
+    "lines": [
+     "Kelana Jaya"
+    ],
+    "walk_minutes": 0,
+    "note": "Connects into Avenue K concourse, lift to Level 4. From Pavilion, one MRT stop or about 15 minutes on foot."
+   },
+   "source_url": "https://carouselandco.com/ticketing/",
+   "discovered_via": "other",
+   "self_eval": {
+    "verdict": "pass",
+    "reason": "The cheapest version is RM35 for two hours of games with popcorn, which undercuts an escape room on time per ringgit, and it sits in the pocket he already walks. The catch travels with it: the ticket is the cost, food is 10% off rather than included.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-15"
+   },
+   "maps": {
+    "in_list": true,
+    "list_name": "🎮 Games + Food",
+    "added_on": "2026-12-15"
+   },
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15"
+  },
+  {
+   "id": "ani-honbu-sungei-wang",
+   "name": "Ani Honbu @ Sungei Wang",
+   "cluster": "bukit-bintang-klcc",
+   "area": "Bukit Bintang, Kuala Lumpur",
+   "venue": "GP12, Ground Floor, JUMPA at Sungei Wang Plaza, Jalan Sultan Ismail, 55100 Kuala Lumpur",
+   "kind": "figurine and hobby shop",
+   "value_tier": null,
+   "price_now": "Free to browse",
+   "comparator": "a paid attraction would charge entry; browsing costs nothing",
+   "rating": 4.9,
+   "reviews": 600,
+   "hours": "opens 11am",
+   "transit": {
+    "station": "Bukit Bintang MRT (KG18)",
+    "lines": [
+     "Putrajaya"
+    ],
+    "walk_minutes": 4,
+    "note": "Through Sungei Wang Plaza to JUMPA on the ground floor."
+   },
+   "source_url": "https://maps.google.com/?cid=3923496749174204312",
+   "discovered_via": "google",
+   "self_eval": {
+    "verdict": "pass",
+    "reason": "Browsable, costs nothing, central, indoors: the exact pattern of his five seeds, and it adds tabletop and figure stock rather than another mall.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-15"
+   },
+   "maps": {
+    "in_list": true,
+    "list_name": "🚶 Walk for Happiness",
+    "added_on": "2026-12-15"
+   },
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15"
+  },
+  {
+   "id": "ctrl-play-setapak",
+   "name": "CTRL + PLAY (Setapak)",
+   "cluster": "setapak-danau-kota",
+   "area": "Taman Danau Kota, Setapak, Kuala Lumpur",
+   "venue": "68-1 & 68-2, Jalan Danau Niaga 1, Taman Danau Kota, Crystal Ville, 53300 Kuala Lumpur",
+   "kind": "sim racing, pool and console lounge",
+   "value_tier": "activity_first",
+   "price_now": "PC gaming RM6-8 an hour; PS5 and racing rigs RM20-25 an hour; 11 pool tables and 2 snooker tables on top",
+   "comparator": "PC at RM6 an hour matches Double Crit; the rigs at RM20-25 are above it and buy a Thrustmaster setup with twenty rigs under one roof",
+   "rating": 5.0,
+   "reviews": 1707,
+   "hours": "opens 12pm, runs late",
+   "transit": {
+    "station": "Wangsa Maju LRT (KJ3)",
+    "lines": [
+     "Kelana Jaya"
+    ],
+    "walk_minutes": 12,
+    "note": "Or a short Grab from the station."
+   },
+   "source_url": "https://www.familyaction.my/activity/ctrl-play-setapak-sim-racing-pool-ps5-crystal-ville",
+   "discovered_via": "google",
+   "self_eval": {
+    "verdict": "pass",
+    "reason": "The PC rate matches Double Crit and the rigs are the premium he would pay for, with the pool tables making it a two-hour stop rather than an hour. Setapak is not his usual pocket, which is the point of the off-pattern third.",
+    "mould": "off_pattern",
+    "checked_on": "2026-12-15"
+   },
+   "maps": {
+    "in_list": true,
+    "list_name": "🎮 Games + Food",
+    "added_on": "2026-12-15"
+   },
+   "last_verified": "2026-12-15",
+   "first_sent": "2026-12-15"
   }
+ ],
+ "clusters": {},
+ "sent": [
+  {
+   "id": "carousel-and-co",
+   "name": "Carousel & Co",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "ani-honbu-sungei-wang",
+   "name": "Ani Honbu @ Sungei Wang",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "ctrl-play-setapak",
+   "name": "CTRL + PLAY (Setapak)",
+   "date": "2026-12-15"
+  }
+ ],
+ "do_not_repeat": [],
+ "considered_and_dropped": [
+  {
+   "name": "Rocku Yakiniku @ Pavilion Kuala Lumpur",
+   "area": "Bukit Bintang",
+   "rating": 4.6,
+   "reviews": 4179,
+   "price": "RM40-140 a head; deluxe buffet RM68 weekday, RM73 weekend",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Food-first shape, but not cheap for its kind: RM68 for a yakiniku buffet sits in the middle of the KL band, so the live music and magic are a bonus rather than a discount. Revisit only if a promotion puts the buffet clearly under the band.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-15"
+   }
+  },
+  {
+   "name": "Game On Sport Hub, Pavilion Bukit Jalil",
+   "area": "Bukit Jalil",
+   "rating": 4.8,
+   "reviews": 2331,
+   "price": "one admission pass, price not published anywhere readable",
+   "self_eval": {
+    "verdict": "hold",
+    "reason": "Open, well reviewed and the right shape (bowling and arcade on one pass), but no pass price could be read, so cheap-for-its-kind cannot be judged. Held for the price rather than rejected.",
+    "mould": "off_pattern",
+    "checked_on": "2026-12-15"
+   }
+  },
+  {
+   "name": "My Esport Centre",
+   "area": "Kuala Lumpur",
+   "rating": 4.4,
+   "reviews": 7,
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Seven reviews is too thin to mean anything against the 4.3 bar.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-15"
+   }
+  }
+ ],
+ "maps_list": {
+  "rule": "Three lists, route by kind. Never create a second of any of them.",
+  "walk": {
+   "name": "🚶 Walk for Happiness",
+   "url": "https://maps.app.goo.gl/yPTVB7dEcB4Ma8Fj8",
+   "holds": "free events and places"
+  },
+  "food": {
+   "name": "🍜 KL Cheap Eats",
+   "url": "https://maps.app.goo.gl/px68MoPftirvRc1u9",
+   "holds": "plain food finds"
+  },
+  "games_and_food": {
+   "name": "🎮 Games + Food",
+   "url": "https://maps.app.goo.gl/mgVeuGrhrQuR9xC38",
+   "holds": "every value-category find, food first and activity first alike"
+  }
+ },
+ "maps_run": {
+  "date": "2026-12-15",
+  "pins_added": 3,
+  "games_and_food_places_after": 9,
+  "walk_places_after": 10,
+  "note": "Verified by opening both share links after pinning."
+ }
 }
