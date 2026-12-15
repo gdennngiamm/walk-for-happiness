@@ -92,8 +92,8 @@
    "venue": "68-1 & 68-2, Jalan Danau Niaga 1, Taman Danau Kota, Crystal Ville, 53300 Kuala Lumpur",
    "kind": "sim racing, pool and console lounge",
    "value_tier": "activity_first",
-   "price_now": "PC gaming RM6-8 an hour; PS5 and racing rigs RM20-25 an hour; 11 pool tables and 2 snooker tables on top",
-   "comparator": "PC at RM6 an hour matches Double Crit; the rigs at RM20-25 are above it and buy a Thrustmaster setup with twenty rigs under one roof",
+   "price_now": "PC gaming RM6-8 an hour; pool and snooker tables in the same room, hourly rate not published; racing rigs and PS5 are RM20-25 an hour and are the expensive option",
+   "comparator": "PC at RM6 an hour matches Double Crit. The rigs at RM20-25 are over the RM15 ceiling and are named as the treat, not the pitch.",
    "rating": 5.0,
    "reviews": 1707,
    "hours": "opens 12pm, runs late",
@@ -109,7 +109,7 @@
    "discovered_via": "google",
    "self_eval": {
     "verdict": "pass",
-    "reason": "The PC rate matches Double Crit and the rigs are the premium he would pay for, with the pool tables making it a two-hour stop rather than an hour. Setapak is not his usual pocket, which is the point of the off-pattern third.",
+    "reason": "The half we stand behind is the cheap half: PC at RM6-8 an hour matches Double Crit, and the pool and snooker tables sit in the same room. The racing rigs at RM20-25 an hour are over the RM15 ceiling, so the entry names them as the expensive option rather than the pitch. Re-worded on 15 Dec 2026 after the per-hour rule came in.",
     "mould": "off_pattern",
     "checked_on": "2026-12-15"
    },
@@ -119,7 +119,15 @@
     "added_on": "2026-12-15"
    },
    "last_verified": "2026-12-15",
-   "first_sent": "2026-12-15"
+   "first_sent": "2026-12-15",
+   "per_hour": {
+    "pc": 8.0,
+    "rigs_ps5": 25.0,
+    "pool": "not published; ask at the counter",
+    "yardstick": "Double Crit PC RM6, Switch 2 RM10, PS5 RM15 an hour",
+    "verdict_on_price": "the PC and pool half passes, the rig half does not and is not the reason to go"
+   },
+   "price_gaps": "Pool and snooker rates are not published on ctrlplay.my, on Google Maps, or in any listing I could read, and the venue booking app sits behind a WhatsApp OTP, so the number has to come from the counter."
   }
  ],
  "clusters": {},
