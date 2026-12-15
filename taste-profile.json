@@ -129,8 +129,15 @@
   },
   "price_calibration": {
    "reference": "Double Crit Cyber Cafe: PC RM6 an hour, PS5 RM15, Switch 2 RM10, 4.9 from 82 reviews. He picked it out himself on 15 Dec 2026: \"the double crit one is very good\".",
-   "rule": "Cheap per hour with a real setup is what he reacted to, so the hourly rate is now a yardstick. A place asking RM20 or more per head per hour has to justify itself against Double Crit in the entry itself: what the extra money buys, named. It never leads a digest on price alone.",
-   "applies_to": "Both tiers. It sets the price end, not the tier order: a food-first find can still rank above an activity-first one, but a food-first find at RM20 an hour still has to say what the extra buys."
+   "rule": "Cheap per hour with a real setup is what he reacted to, so the hourly rate is a yardstick. Anything where you pay for the activity, food discounted or not, is converted to a price per hour for a realistic visit (about two hours) and held against Double Crit's own rates: PC RM6, Switch 2 RM10, PS5 RM15. Over RM15 an hour it fails unless the entry names what the extra money buys. A tier label does not substitute for the sum.",
+   "applies_to": "Both tiers. It sets the price end, not the tier order: a food-first find can still rank above an activity-first one, but a food-first find at RM20 an hour still has to say what the extra buys.",
+   "bands": {
+    "pc": "RM6-8 an hour",
+    "switch": "RM10 an hour",
+    "ps5": "RM15 an hour",
+    "pass_ceiling": "RM15 an hour for a realistic visit, above which the entry has to justify itself"
+   },
+   "learned_from": "He pushed back on Carousel & Co on 15 Dec 2026: RM35 for about two hours is roughly RM17 an hour, activity first with food discounted rather than included. Held off the Games + Food list pending his answer, and the gate now makes the per-hour sum the test rather than the label."
   }
  },
  "value_seeds": [
