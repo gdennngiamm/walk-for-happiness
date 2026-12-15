@@ -153,13 +153,14 @@
    "area": "Bukit Jalil",
    "rating": 4.8,
    "reviews": 2331,
-   "price": "one admission pass, price not published anywhere readable",
+   "price": "live booking flow 15 Dec 2026: Adult Superday RM41 online, Kid Superday (3-12) RM38, Family Pass (2 adults + 1 kid) RM115, grip socks RM7 and compulsory; night owl RM21 is counter-only, 8-10pm",
    "self_eval": {
-    "verdict": "hold",
-    "reason": "Open, well reviewed and the right shape (bowling and arcade on one pass), but no pass price could be read, so cheap-for-its-kind cannot be judged. Held for the price rather than rejected.",
+    "verdict": "fail",
+    "reason": "Not the food-plus-activity shape: the pass buys sports and arcade access with no food included or discounted, and food is whatever Pavilion sells upstairs. On price it is RM41 online plus RM7 compulsory grip socks, so RM48 a head before eating, which is above the Double Crit yardstick and buys a day rather than an hour. Worth revisiting only through the RM21 counter-only night owl rate or a promotion.",
     "mould": "off_pattern",
     "checked_on": "2026-12-15"
-   }
+   },
+   "price_source": "bookings.gameonthemepark.com ticket flow for Pavilion Bukit Jalil, read 2026-12-15"
   },
   {
    "name": "My Esport Centre",
