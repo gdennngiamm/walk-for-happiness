@@ -1,146 +1,198 @@
 {
-  "schema_version": 1,
-  "updated": "2026-12-15",
-  "sent": [
-    {
-      "place_id": "people-textile-exhibition-2026",
-      "name": "People Textile (Kedai Kain People) Exhibition",
-      "venue": "People Textile, 13-15 Jalan Petaling",
-      "dates_sent": "2026-11-28 to 2026-12-31",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "jumanji-open-world-2026",
-      "name": "Jumanji: Open World - A Christmas Adventure",
-      "venue": "Pavilion Damansara Heights",
-      "dates_sent": "2026-11-18 to 2027-01-03",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "omocha-japanese-toys-today-kl-2026",
-      "name": "OMOCHA: Japanese Toys Today",
-      "venue": "GMBB, 2 Jalan Robertson",
-      "dates_sent": "2026-12-18 to 2027-01-10",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "public-market-christmas-mytown-2026",
-      "name": "Public Market: Christmas Edition at MyTOWNKL",
-      "venue": "MyTOWN Shopping Centre, MRT tunnel",
-      "dates_sent": "2026-12-18 to 2026-12-20",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "weekend-japanese-film-show-kanasando-2026-12",
-      "name": "The Weekend Japanese Film Show: KANASANDO",
-      "venue": "GSC Mid Valley Megamall",
-      "dates_sent": "2026-12-19",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "mirror-my-music-festival-2026",
-      "name": "Mirror My Music Festival 2026",
-      "venue": "LaLaport BBCC",
-      "dates_sent": "2026-12-19 to 2026-12-20",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "kl-car-free-morning",
-      "name": "KL Car-Free Morning",
-      "venue": "Dataran DBKL",
-      "dates_sent": "Every Sunday, 07:00-09:00 (the 20 Dec instance was sent)",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "big-bad-wolf-books-kl-2026",
-      "name": "Big Bad Wolf Books KL 2026",
-      "venue": "Sunway Pyramid Convention Centre",
-      "dates_sent": "2026-12-18 to 2026-12-27",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "sun-bear-malaysia-2026",
-      "name": "Sun Bear Malaysia 2026/2027",
-      "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
-      "dates_sent": "2026-11-25 to 2027-01-10",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "galeri-petronas-first-glimpse-2026",
-      "name": "Galeri PETRONAS: First Glimpse",
-      "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
-      "dates_sent": "2026-08-28 to 2027-03-31",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "readiculous-book-club-2026-12-17",
-      "name": "Readiculous Book Club",
-      "venue": "Lot L3, 99C Jalan SS 25/2",
-      "dates_sent": "2026-12-17",
-      "sent_on": "2026-12-15"
-    },
-    {
-      "place_id": "christmas-wonderland-central-market-2026",
-      "name": "Christmas Wonderland at Central Market",
-      "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
-      "dates_sent": "2026-12-18 to 2026-12-21",
-      "sent_on": "2026-12-15"
-    }
-  ],
-  "do_not_repeat": [
-    {
-      "place_id": "kl-car-free-morning",
-      "reason": "Weekly fixture. Already known after 2026-12-15; only mention again for a special edition or a change of route or closure."
-    },
-    {
-      "place_id": "public-market-christmas-mytown-2026",
-      "reason": "The 25-27 Dec dates are the same edition, not a new one. Only resend if the organiser announces something different."
-    },
-    {
-      "place_id": "jumanji-open-world-2026",
-      "reason": "Runs to 3 Jan 2027. Already sent; do not resend as new."
-    },
-    {
-      "place_id": "omocha-japanese-toys-today-kl-2026",
-      "reason": "Runs to 10 Jan 2027. Already sent; do not resend as new."
-    }
-  ],
-  "considered_and_dropped": [
-    {
-      "name": "Sunday Activities For Little Makers, Muara Arts",
-      "reason": "Not free for him: children under 12 enter free but accompanying adults need a gallery ticket."
-    },
-    {
-      "name": "Little Life Moment Carnival, Central i-City Shah Alam",
-      "reason": "Family game stations are RM39 and general admission is not published, so free entry could not be confirmed."
-    },
-    {
-      "name": "JAMPj Xmas Market by Whisper Wonder, JAM PJ Section 13",
-      "reason": "Hours still unpublished by the organiser on 2026-12-15."
-    },
-    {
-      "name": "Comic Fiesta 2026, KLCC",
-      "reason": "Ticketed, not free."
-    },
-    {
-      "name": "LEGO Pop-Up Store at 118 Mall",
-      "reason": "Surfaced on TikTok (public post, 1 week old). No organiser page with dates or admission, so nothing to verify against."
-    },
-    {
-      "name": "Chase Christmas Market at Alfa Bangsar, 19-20 Dec",
-      "reason": "Aggregator listing only; no organiser page found to confirm free entry."
-    },
-    {
-      "name": "A Little More Joy pop-up at Steppes Mont Kiara",
-      "reason": "Aggregator listing only; no organiser page found."
-    },
-    {
-      "name": "Mamee Monster activities at Sunway Pyramid, 16-20 Dec",
-      "reason": "News and aggregator coverage only; no organiser page confirming free entry and times."
-    },
-    {
-      "name": "ARTWAKA Subang Jaya, 17-19 Dec",
-      "reason": "Aggregator listing only; no organiser page found."
-    }
-  ]
+ "schema_version": 1,
+ "updated": "2026-12-18",
+ "sent": [
+  {
+   "place_id": "people-textile-exhibition-2026",
+   "name": "People Textile (Kedai Kain People) Exhibition",
+   "venue": "People Textile, 13-15 Jalan Petaling",
+   "dates_sent": "2026-11-28 to 2026-12-31",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "jumanji-open-world-2026",
+   "name": "Jumanji: Open World - A Christmas Adventure",
+   "venue": "Pavilion Damansara Heights",
+   "dates_sent": "2026-11-18 to 2027-01-03",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "omocha-japanese-toys-today-kl-2026",
+   "name": "OMOCHA: Japanese Toys Today",
+   "venue": "GMBB, 2 Jalan Robertson",
+   "dates_sent": "2026-12-18 to 2027-01-10",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "public-market-christmas-mytown-2026",
+   "name": "Public Market: Christmas Edition at MyTOWNKL",
+   "venue": "MyTOWN Shopping Centre, MRT tunnel",
+   "dates_sent": "2026-12-18 to 2026-12-20",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "weekend-japanese-film-show-kanasando-2026-12",
+   "name": "The Weekend Japanese Film Show: KANASANDO",
+   "venue": "GSC Mid Valley Megamall",
+   "dates_sent": "2026-12-19",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "mirror-my-music-festival-2026",
+   "name": "Mirror My Music Festival 2026",
+   "venue": "LaLaport BBCC",
+   "dates_sent": "2026-12-19 to 2026-12-20",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "kl-car-free-morning",
+   "name": "KL Car-Free Morning",
+   "venue": "Dataran DBKL",
+   "dates_sent": "Every Sunday, 07:00-09:00 (the 20 Dec instance was sent)",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "big-bad-wolf-books-kl-2026",
+   "name": "Big Bad Wolf Books KL 2026",
+   "venue": "Sunway Pyramid Convention Centre",
+   "dates_sent": "2026-12-18 to 2026-12-27",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "sun-bear-malaysia-2026",
+   "name": "Sun Bear Malaysia 2026/2027",
+   "venue": "Bangunan Sultan Abdul Samad, Jalan Raja",
+   "dates_sent": "2026-11-25 to 2027-01-10",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "galeri-petronas-first-glimpse-2026",
+   "name": "Galeri PETRONAS: First Glimpse",
+   "venue": "Ombak KLCC, Ground Floor, 20 Persiaran KLCC",
+   "dates_sent": "2026-08-28 to 2027-03-31",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "readiculous-book-club-2026-12-17",
+   "name": "Readiculous Book Club",
+   "venue": "Lot L3, 99C Jalan SS 25/2",
+   "dates_sent": "2026-12-17",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "place_id": "christmas-wonderland-central-market-2026",
+   "name": "Christmas Wonderland at Central Market",
+   "venue": "Central Market Kuala Lumpur, Jalan Hang Kasturi",
+   "dates_sent": "2026-12-18 to 2026-12-21",
+   "sent_on": "2026-12-15"
+  },
+  {
+   "id": "matic-cultural-show-2026-12",
+   "name": "MaTiC Cultural Show",
+   "date": "2026-12-18",
+   "source_url": "https://matic.gov.my/imedia/cultural-show"
+  },
+  {
+   "id": "sunway-putra-free-workshops-2026-12",
+   "name": "Free craft workshops at Sunway Putra Mall",
+   "date": "2026-12-18",
+   "source_url": "https://www.sunwayputramall.com/events/workshops-local-alley-suncatcher-19-dec-2026-11-18-1238"
+  }
+ ],
+ "do_not_repeat": [
+  {
+   "place_id": "kl-car-free-morning",
+   "reason": "Weekly fixture. Already known after 2026-12-15; only mention again for a special edition or a change of route or closure."
+  },
+  {
+   "place_id": "public-market-christmas-mytown-2026",
+   "reason": "The 25-27 Dec dates are the same edition, not a new one. Only resend if the organiser announces something different."
+  },
+  {
+   "place_id": "jumanji-open-world-2026",
+   "reason": "Runs to 3 Jan 2027. Already sent; do not resend as new."
+  },
+  {
+   "place_id": "omocha-japanese-toys-today-kl-2026",
+   "reason": "Runs to 10 Jan 2027. Already sent; do not resend as new."
+  }
+ ],
+ "considered_and_dropped": [
+  {
+   "name": "Sunday Activities For Little Makers, Muara Arts",
+   "reason": "Not free for him: children under 12 enter free but accompanying adults need a gallery ticket."
+  },
+  {
+   "name": "Little Life Moment Carnival, Central i-City Shah Alam",
+   "reason": "Family game stations are RM39 and general admission is not published, so free entry could not be confirmed."
+  },
+  {
+   "name": "JAMPj Xmas Market by Whisper Wonder, JAM PJ Section 13",
+   "reason": "Hours still unpublished by the organiser on 2026-12-15."
+  },
+  {
+   "name": "Comic Fiesta 2026, KLCC",
+   "reason": "Ticketed, not free."
+  },
+  {
+   "name": "LEGO Pop-Up Store at 118 Mall",
+   "reason": "Surfaced on TikTok (public post, 1 week old). No organiser page with dates or admission, so nothing to verify against."
+  },
+  {
+   "name": "Chase Christmas Market at Alfa Bangsar, 19-20 Dec",
+   "reason": "Aggregator listing only; no organiser page found to confirm free entry."
+  },
+  {
+   "name": "A Little More Joy pop-up at Steppes Mont Kiara",
+   "reason": "Aggregator listing only; no organiser page found."
+  },
+  {
+   "name": "Mamee Monster activities at Sunway Pyramid, 16-20 Dec",
+   "reason": "News and aggregator coverage only; no organiser page confirming free entry and times."
+  },
+  {
+   "name": "ARTWAKA Subang Jaya, 17-19 Dec",
+   "reason": "Aggregator listing only; no organiser page found."
+  },
+  {
+   "name": "Merry MOMO Christmas, Pavilion Bukit Jalil (18-20 Dec)",
+   "reason": "Programme verified on the mall page, but no admission price is published anywhere on it, so free entry could not be confirmed. Held, not dropped on merit.",
+   "self_eval": {
+    "verdict": "hold",
+    "reason": "Right shape for a date walk, but the free claim is unverified.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-18"
+   }
+  },
+  {
+   "name": "Jolly Jingle Fest, Ombak KLCC (24-27 Dec)",
+   "reason": "Organiser page lists 100 stalls, bands and snowfall with no door fee published, so free entry could not be confirmed. Held.",
+   "self_eval": {
+    "verdict": "hold",
+    "reason": "Free entry unverified; the page prices nothing either way.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-18"
+   }
+  },
+  {
+   "name": "Colours of Devotion: INKAA x HKY Collections at SMTH by Else (5 Dec-3 Jan)",
+   "reason": "Charming craft exhibition but the venue page does not state free entry, and it sits inside the same Chinatown stretch already covered by the People Textile exhibition he has been sent.",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Free entry unstated and it duplicates a pocket already sent this month.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-18"
+   }
+  },
+  {
+   "name": "Timeless Christmas 2026, Sunway Wangsa Mall (19-25 Dec)",
+   "reason": "Only found on an aggregator listing, with no organiser page to verify the free claim against.",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Aggregator only; nothing to verify against.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-18"
+   }
+  }
+ ]
 }
