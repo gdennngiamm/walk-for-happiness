@@ -1,115 +1,247 @@
 {
-  "schema_version": 1,
-  "updated": "2026-12-15",
-  "note": "Cheap food worth going out of your way for. The bar is in spec/food-digest.md: rating 4.3+ on Google, cheap for what it is rather than cheap overall, reachable, and open. Every record names its comparator.",
-  "places": [
-    {
-      "id": "mero-nepal-restaurant",
-      "name": "Mero Nepal Restaurant",
-      "cuisine": "Nepali",
-      "dish": "Momo, thukpa, dhal bhat set",
-      "price_now": "RM 1-20 per person (Google's crowd-reported range, 12 reporters)",
-      "comparator": {
-        "kind": "Nepali kitchen in KL",
-        "other_place": "de' Kasthamandap, The Robertson, Bukit Bintang",
-        "other_price": "RM 20-40 per person (menufyy menu listing)",
-        "verdict": "Cheap for its kind: the whole-person range here sits below where the other Nepali kitchen in KL starts."
-      },
-      "rating": 4.5,
-      "reviews": 256,
-      "area": "City Centre, Kuala Lumpur",
-      "cluster": "chinatown-pasar-seni",
-      "address": "27, Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
-      "transit": {
-        "station": "Pasar Seni",
-        "lines": [
-          "MRT Kajang Line",
-          "LRT Kelana Jaya Line"
-        ],
-        "walk_minutes": 4,
-        "note": "On Jalan Tun H S Lee, a few minutes from the station and inside the Chinatown walk."
-      },
-      "opening_hours_note": "Closed at the time of the run; opens 9am.",
-      "source_url": "https://www.google.com/maps/search/?api=1&query=Mero+Nepal+Restaurant&query_place_id=ChIJtx20WtJJzDERJv8eQqMkmrM",
-      "discovered_via": "google",
-      "last_verified": "2026-12-15",
-      "first_sent": null,
-      "tags": [
-        "exotic",
-        "nepali",
-        "cheap-for-kind",
-        "chinatown",
-        "momo"
-      ],
-      "maps": {
-        "in_list": false,
-        "list_name": "🍜 KL Cheap Eats",
-        "added_on": null
-      }
-    }
-  ],
-  "sent": [],
-  "do_not_repeat": [],
-  "considered_and_dropped": [
-    {
-      "name": "Uyghur Saray",
-      "reason": "Rating 4.8 with 524 reviews, but Google marks it permanently closed. Dropped however good the reviews were."
-    },
-    {
-      "name": "Dippers | Birria Tacos, USJ 9",
-      "reason": "Rating 4.3, birria tacos are exactly the exotic-and-cheap profile, but marked permanently closed. This is the kind of place the run should keep hunting for."
-    },
-    {
-      "name": "LaPARK Foodtrucks, Jalan Conlay",
-      "reason": "Food-truck park, rating 4.1 and marked permanently closed."
-    },
-    {
-      "name": "Meshrep China Xinjiang Muslim Cuisine, Jalan Inai",
-      "reason": "Rating 4.2, below the 4.3 bar."
-    },
-    {
-      "name": "S Double One Restaurant, Desa Sri Hartamas (Myanmar)",
-      "reason": "Rating 3.5, below the bar."
-    },
-    {
-      "name": "Thalluvandi Restaurant, Brickfields",
-      "reason": "Rating 3.7, below the bar."
-    },
-    {
-      "name": "Kabul Darbar, Ampang (Afghan)",
-      "reason": "Rating 4.5, but the prices are standard to high for the cuisine: chicken koobideh RM24.90, lamb koobideh RM32.90, naan RM4.90 on its delivery menu. Not cheap for its kind."
-    }
-  ],
-  "held": [
-    {
-      "name": "Sudanese Corner, One South, Seri Kembangan",
-      "reason": "Rating 4.8 and genuinely exotic, but no menu price could be verified in the run. Held, not rejected: worth a second look with a price source.",
-      "status": "held",
-      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
-    },
-    {
-      "name": "ZAYYAR Restoran (Burmese), Jalan Silang",
-      "reason": "Rating 4.3 clears the bar, but no price could be verified. Held.",
-      "status": "held",
-      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
-    },
-    {
-      "name": "Aung Nan Daw Restaurant (Burmese), Lebuh Pudu",
-      "reason": "Rating 4.4 clears the bar, but no price could be verified. Held.",
-      "status": "held",
-      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
-    },
-    {
-      "name": "Hadramawt Kitchen, Bangsar (Yemeni)",
-      "reason": "Rating 4.9 with 727 reviews, and the delivery menu has cheap entry points (plain lamb soup RM3, lentil soup RM14, Arabic salad RM14), but the main dishes were not priced in the run, so cheap-for-its-kind could not be shown. Held.",
-      "status": "held",
-      "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
-    }
-  ],
-  "price_rule": "Current menu or delivery price first; a dated price from a recent TikTok, review or photographed menu board is allowed when the record names the source and the date, and the digest says which prices are confirmed today and which are dated.",
-  "maps_list": {
-    "name": "🍜 KL Cheap Eats",
-    "url": "https://maps.app.goo.gl/px68MoPftirvRc1u9",
-    "note": "The food list, separate from the walk list. Food finds append here. Never create a second list of either kind."
+ "schema_version": 1,
+ "updated": "2026-12-19",
+ "note": "Cheap food worth going out of your way for. The bar is in spec/food-digest.md: rating 4.3+ on Google, cheap for what it is rather than cheap overall, reachable, and open. Every record names its comparator.",
+ "places": [
+  {
+   "id": "mero-nepal-restaurant",
+   "name": "Mero Nepal Restaurant",
+   "cuisine": "Nepali",
+   "dish": "Momo, thukpa, dhal bhat set",
+   "price_now": "RM 1-20 per person (Google's crowd-reported range, 12 reporters)",
+   "comparator": {
+    "kind": "Nepali kitchen in KL",
+    "other_place": "de' Kasthamandap, The Robertson, Bukit Bintang",
+    "other_price": "RM 20-40 per person (menufyy menu listing)",
+    "verdict": "Cheap for its kind: the whole-person range here sits below where the other Nepali kitchen in KL starts."
+   },
+   "rating": 4.5,
+   "reviews": 256,
+   "area": "City Centre, Kuala Lumpur",
+   "cluster": "chinatown-pasar-seni",
+   "address": "27, Jalan Tun H S Lee, City Centre, 50000 Kuala Lumpur",
+   "transit": {
+    "station": "Pasar Seni",
+    "lines": [
+     "MRT Kajang Line",
+     "LRT Kelana Jaya Line"
+    ],
+    "walk_minutes": 4,
+    "note": "On Jalan Tun H S Lee, a few minutes from the station and inside the Chinatown walk."
+   },
+   "opening_hours_note": "Closed at the time of the run; opens 9am.",
+   "source_url": "https://www.google.com/maps/search/?api=1&query=Mero+Nepal+Restaurant&query_place_id=ChIJtx20WtJJzDERJv8eQqMkmrM",
+   "discovered_via": "google",
+   "last_verified": "2026-12-15",
+   "first_sent": null,
+   "tags": [
+    "exotic",
+    "nepali",
+    "cheap-for-kind",
+    "chinatown",
+    "momo"
+   ],
+   "maps": {
+    "in_list": false,
+    "list_name": "🍜 KL Cheap Eats",
+    "added_on": null
+   }
+  },
+  {
+   "id": "aung-nan-daw",
+   "name": "Aung Nan Daw Restaurant",
+   "cuisine": "Burmese",
+   "dish": "mohinga, tea leaf salad, curries with rice",
+   "area": "Pudu, Kuala Lumpur",
+   "venue": "F5, 1st Floor, Pudu Street, 50050 Kuala Lumpur",
+   "cluster": "pudu-jalan-silang",
+   "price_now": "RM1-20 per person on Google, crowd-reported by 4 people only",
+   "comparator": "same band as Mero Nepal, the Nepali place he liked; a full meal under RM20",
+   "rating": 4.4,
+   "reviews": 90,
+   "hours": "open until 8pm",
+   "transit": {
+    "station": "Pasar Seni MRT",
+    "lines": [
+     "Kajang"
+    ],
+    "walk_minutes": 6,
+    "note": "Masjid Jamek is a similar walk."
+   },
+   "source_url": "https://www.google.com/maps/search/Aung+Nan+Daw+Restaurant+Lebuh+Pudu",
+   "discovered_via": "google",
+   "self_eval": {
+    "verdict": "pass",
+    "reason": "Burmese is one of the cuisines KL barely has, the rating has held at 4.4 across 90 reviews, and the crowd-reported band is under RM20 a head. The 4-person sample is thin, so the entry says so.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   },
+   "maps": {
+    "in_list": true,
+    "list_name": "🍜 KL Cheap Eats",
+    "added_on": "2026-12-19"
+   },
+   "last_verified": "2026-12-19",
+   "first_sent": "2026-12-19"
+  },
+  {
+   "id": "zayyar-restoran",
+   "name": "ZAYYAR Restoran",
+   "cuisine": "Burmese (halal)",
+   "dish": "mohinga, Burmese tea, bean flatbread, fried snacks",
+   "area": "Jalan Silang, Kuala Lumpur",
+   "venue": "Jalan Silang, City Centre, 50050 Kuala Lumpur",
+   "cluster": "pudu-jalan-silang",
+   "price_now": "RM1-20 per person on Google, crowd-reported by 27 people",
+   "comparator": "same band as Mero Nepal; a full meal under RM20",
+   "rating": 4.3,
+   "reviews": 219,
+   "hours": "open until 8pm",
+   "transit": {
+    "station": "Masjid Jamek LRT",
+    "lines": [
+     "Ampang/Sri Petaling",
+     "Kelana Jaya"
+    ],
+    "walk_minutes": 5,
+    "note": "Walk to Pudu afterwards for the second Burmese kitchen."
+   },
+   "source_url": "https://www.google.com/maps/search/ZAYYAR+Restoran+Jalan+Silang",
+   "discovered_via": "google",
+   "self_eval": {
+    "verdict": "pass",
+    "reason": "Clears 4.3 on a real sample of 219, and the RM1-20 band comes from 27 people rather than a handful, so cheap-for-its-kind holds up.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   },
+   "maps": {
+    "in_list": true,
+    "list_name": "🍜 KL Cheap Eats",
+    "added_on": "2026-12-19"
+   },
+   "last_verified": "2026-12-19",
+   "first_sent": "2026-12-19"
   }
+ ],
+ "sent": [],
+ "do_not_repeat": [],
+ "considered_and_dropped": [
+  {
+   "name": "Uyghur Saray",
+   "reason": "Rating 4.8 with 524 reviews, but Google marks it permanently closed. Dropped however good the reviews were."
+  },
+  {
+   "name": "Dippers | Birria Tacos, USJ 9",
+   "reason": "Rating 4.3, birria tacos are exactly the exotic-and-cheap profile, but marked permanently closed. This is the kind of place the run should keep hunting for."
+  },
+  {
+   "name": "LaPARK Foodtrucks, Jalan Conlay",
+   "reason": "Food-truck park, rating 4.1 and marked permanently closed."
+  },
+  {
+   "name": "Meshrep China Xinjiang Muslim Cuisine, Jalan Inai",
+   "reason": "Rating 4.2, below the 4.3 bar."
+  },
+  {
+   "name": "S Double One Restaurant, Desa Sri Hartamas (Myanmar)",
+   "reason": "Rating 3.5, below the bar."
+  },
+  {
+   "name": "Thalluvandi Restaurant, Brickfields",
+   "reason": "Rating 3.7, below the bar."
+  },
+  {
+   "name": "Kabul Darbar, Ampang (Afghan)",
+   "reason": "Rating 4.5, but the prices are standard to high for the cuisine: chicken koobideh RM24.90, lamb koobideh RM32.90, naan RM4.90 on its delivery menu. Not cheap for its kind."
+  },
+  {
+   "name": "Lankan Cafe (Sri Lankan), PJ",
+   "rating": 4.1,
+   "reviews": 998,
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Below the 4.3 bar.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   }
+  },
+  {
+   "name": "Cafe Colombo, The Exchange TRX (Sri Lankan)",
+   "rating": 4.7,
+   "reviews": 1791,
+   "price": "RM20-120 a head",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Clears the rating easily but RM20-120 is not cheap for Sri Lankan food.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   }
+  },
+  {
+   "name": "Serendib (Sri Lankan)",
+   "rating": 4.6,
+   "reviews": 781,
+   "price": "RM20-120 a head",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Same as Cafe Colombo: good rating, wrong price band for the cuisine.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   }
+  },
+  {
+   "name": "Mandy Alyemen (Yemeni)",
+   "rating": 5.0,
+   "reviews": 100,
+   "price": "chicken mandy RM20, lamb kabsa RM40-42, hummus RM16",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Standard pricing for Yemeni in KL, not cheap for its kind.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   }
+  }
+ ],
+ "held": [
+  {
+   "name": "Sudanese Corner, One South, Seri Kembangan",
+   "reason": "foodpanda lists a Sudan Foods in Seri Kembangan with an Agashe chicken meal at RM16.80 (read 19 Dec 2026), but the listing cannot be confirmed as the same kitchen as this record, so it stays held rather than being guessed into the list.",
+   "status": "held",
+   "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named."
+  },
+  {
+   "name": "Hadramawt Kitchen, Bangsar (Yemeni)",
+   "reason": "Yemeni, 4.9 from 727, but the mains on its own menu are RM32-46 (hadramawtkitchen.com, read 19 Dec 2026). Not cheap for its kind: a Yemeni mandi in KL sits well under that.",
+   "status": "dropped",
+   "next_step": "Re-check under the dated-price rule: a recent TikTok, review or photographed menu board price, with the source and date named.",
+   "self_eval": {
+    "verdict": "fail",
+    "reason": "Cheap-for-its-kind fails on its own menu prices.",
+    "mould": "in_mould",
+    "checked_on": "2026-12-19"
+   }
+  }
+ ],
+ "price_rule": "Current menu or delivery price first; a dated price from a recent TikTok, review or photographed menu board is allowed when the record names the source and the date, and the digest says which prices are confirmed today and which are dated.",
+ "maps_list": {
+  "name": "🍜 KL Cheap Eats",
+  "url": "https://maps.app.goo.gl/px68MoPftirvRc1u9",
+  "note": "Plain food finds only. Value-category finds go to 🎮 Games + Food; events and places to 🚶 Walk for Happiness."
+ },
+ "closure_corrections": [
+  {
+   "name": "ATO Gaming Cafe, Plaza Low Yat",
+   "status": "permanently closed on Google Maps",
+   "recorded": "2026-12-15",
+   "corrected_by": "him, checking Google himself",
+   "lesson": "Aggregator listings still showed it trading. Closure status must come from Google Maps or the venue's own page, never from a blog, directory or aggregator.",
+   "live_branch": "ATO Gaming Cafe & Event Hall TTDI is open and is his original food-plus-activity seed."
+  }
+ ],
+ "maps_run": {
+  "date": "2026-12-19",
+  "pins_added": 2,
+  "cheap_eats_places_after": 8,
+  "note": "Verified by reopening the list share link after pinning."
+ }
 }
